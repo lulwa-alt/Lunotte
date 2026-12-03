@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "structured",
+    "name": "Colette",
+    "descriptor": "A considered silhouette",
+    "description": "A sculptural crochet bag with a defined body and distinctive rounded handles. Each piece brings a tactile finish to everyday dressing.",
+    "colours": [
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/structured-chocolate.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/structured-burgundy.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/lifestyle-burgundy.jpeg",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/structured-cream.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Navy",
+        "hex": "#20283a",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/structured-navy.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/navy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/navy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/navy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/structured/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#b98482",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/structured/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/structured/dusty-rose.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/dusty-rose/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/dusty-rose/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/dusty-rose/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 24000,
+    "draftPrice": true,
+    "concept": false,
+    "newArrival": false,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Original LUNOTTE design. Additional generated views are illustrative and must be verified against a physical sample before launch."
+  },
+  {
+    "id": "granny",
+    "name": "Daisy",
+    "descriptor": "A modern heirloom",
+    "description": "A generous shoulder silhouette made distinctive by the timeless geometry of granny squares. A softly expressive piece with a hand-worked feel.",
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#e8ddcb",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/granny-cream.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/granny/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/granny/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/granny/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Sage",
+        "hex": "#89917b",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/sage/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/granny/sage.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/sage/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/sage/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/sage/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Blue",
+        "hex": "#8b9fac",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/granny/dusty-blue/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/granny/dusty-blue.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/dusty-blue/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/dusty-blue/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/dusty-blue/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 28000,
+    "draftPrice": true,
+    "concept": false,
+    "newArrival": false,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Original LUNOTTE design. Additional generated views are illustrative and must be verified against a physical sample before launch."
+  },
+  {
+    "id": "drawstring",
+    "name": "The Bloom",
+    "descriptor": "Soft shape, defined detail",
+    "description": "A relaxed drawstring shape with a gathered opening and easy, tactile character. Designed to move naturally from day plans to evening.",
+    "colours": [
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/drawstring-burgundy.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Blue",
+        "hex": "#879daa",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/drawstring-blue.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/drawstring-chocolate.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/drawstring/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/drawstring/cream.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Olive",
+        "hex": "#77785f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/drawstring/olive/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/drawstring/olive.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/olive/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/olive/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/olive/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 25000,
+    "draftPrice": true,
+    "concept": false,
+    "newArrival": false,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Original LUNOTTE design. Additional generated views are illustrative and must be verified against a physical sample before launch."
+  },
+  {
+    "id": "tote",
+    "name": "The Beach Bag",
+    "descriptor": "Room for the everyday",
+    "description": "A generously proportioned crochet tote with an open, tactile character. A spacious silhouette for everyday essentials.",
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/tote/cream.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#b98482",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/tote/dusty-rose.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/dusty-rose/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/dusty-rose/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/dusty-rose/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/tote/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/tote/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/tote/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Lilac",
+        "hex": "#a69ab1",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/tote/lilac/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/generated/tote/lilac.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/lilac/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/lilac/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/lilac/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 28000,
+    "draftPrice": true,
+    "concept": false,
+    "newArrival": false,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Original LUNOTTE design. Additional generated views are illustrative and must be verified against a physical sample before launch."
+  },
+  {
+    "id": "celeste",
+    "name": "Céleste",
+    "descriptor": "A crescent, softly sculpted",
+    "description": "A sculptural crescent shoulder bag worked in dense herringbone crochet, finished with a short, softly plump tubular strap.",
+    "concept": true,
+    "colours": [
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/celeste/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/celeste/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/celeste/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/celeste/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/celeste/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/celeste/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/celeste/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/celeste/cream.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Sage",
+        "hex": "#89917b",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/celeste/sage/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/celeste/sage.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/sage/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/sage/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/sage/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 26000,
+    "draftPrice": true,
+    "newArrival": true,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Design concept visualisations. Final production specifications and availability require owner approval."
+  },
+  {
+    "id": "bijou",
+    "name": "Bijou",
+    "descriptor": "A little occasion, beautifully made",
+    "description": "A petite trapezoid evening bag shaped in scalloped shell crochet, with polished dark walnut oval ring handles.",
+    "concept": true,
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/bijou/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/bijou/cream.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/bijou/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/bijou/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/bijou/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/bijou/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/bijou/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/bijou/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#b98482",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/bijou/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/bijou/dusty-rose.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/dusty-rose/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/dusty-rose/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/dusty-rose/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 22000,
+    "draftPrice": true,
+    "newArrival": true,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Design concept visualisations. Final production specifications and availability require owner approval."
+  },
+  {
+    "id": "margot",
+    "name": "Margot",
+    "descriptor": "An architectural everyday",
+    "description": "An upright cylindrical bucket silhouette in raised waffle-grid crochet, carried by a long, flat crossbody strap.",
+    "concept": true,
+    "colours": [
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/margot/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/margot/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "hex": "#252321",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/margot/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/margot/black.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/black/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/black/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/black/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/margot/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/margot/cream.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/margot/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/margot/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Navy",
+        "hex": "#20283a",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/margot/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/new-designs/margot/navy.jpg",
+            "generated": true,
+            "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/navy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/navy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/navy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "category": "bags",
+    "priceFils": 29000,
+    "draftPrice": true,
+    "newArrival": true,
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Design concept visualisations. Final production specifications and availability require owner approval."
+  },
+  {
+    "id": "solene",
+    "name": "Solène",
+    "descriptor": "A small gesture, beautifully considered",
+    "description": "An envelope-shaped evening clutch with a diagonal foldover flap, fine ribbed crochet and a slender braided wrist loop.",
+    "category": "bags",
+    "priceFils": 22000,
+    "draftPrice": true,
+    "concept": true,
+    "newArrival": true,
+    "colours": [
+      {
+        "name": "Burgundy",
+        "hex": "#642d3d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/solene/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/solene/burgundy.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/burgundy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/burgundy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/burgundy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/solene/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/solene/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/solene/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/solene/cream.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "New envelope wristlet design concept. Sample construction, dimensions and availability require owner confirmation."
+  },
+  {
+    "id": "aveline",
+    "name": "Aveline",
+    "descriptor": "An east–west silhouette, softly structured",
+    "description": "A cylindrical barrel bag defined by basketweave crochet, rounded ends and a pair of short braided handles.",
+    "category": "bags",
+    "priceFils": 30000,
+    "draftPrice": true,
+    "concept": true,
+    "newArrival": true,
+    "colours": [
+      {
+        "name": "Taupe",
+        "hex": "#b9a38d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/aveline/taupe/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/aveline/taupe.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/taupe/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/taupe/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/taupe/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Navy",
+        "hex": "#20283a",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/aveline/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/aveline/navy.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/navy/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/navy/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/navy/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#50352f",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/aveline/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
+          },
+          {
+            "src": "images/lunotte/refinement/aveline/chocolate.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/chocolate/2.jpg",
+            "generated": true,
+            "label": "AI-generated back view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/chocolate/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/chocolate/4.jpg",
+            "generated": true,
+            "label": "AI-generated model lifestyle"
+          }
+        ]
+      }
+    ],
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "New barrel-bag design concept. Sample construction, dimensions and availability require owner confirmation."
+  },
+  {
+    "id": "alma",
+    "name": "Alma",
+    "descriptor": "The comfort of a considered detail",
+    "description": "A softly textured blanket with a quiet, uniform stitch and a refined ribbed border, based on the uploaded cream reference.",
+    "category": "blankets",
+    "priceFils": null,
+    "draftPrice": false,
+    "concept": true,
+    "newArrival": true,
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/alma/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/blanket-reference.png",
+            "generated": false,
+            "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#b98482",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/alma/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/refinement/alma/dusty-rose.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/dusty-rose/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/dusty-rose/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/alma/dusty-rose/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      }
+    ],
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "Reference-led blanket design. Size, yarn, availability and a fixed price must be confirmed before it can be ordered."
+  },
+  {
+    "id": "noelle",
+    "name": "Noëlle",
+    "descriptor": "A familiar square, reimagined",
+    "description": "A composed arrangement of floral granny squares with subtle raised centres and a softly scalloped border.",
+    "category": "blankets",
+    "priceFils": null,
+    "draftPrice": false,
+    "concept": true,
+    "newArrival": true,
+    "colours": [
+      {
+        "name": "Ivory",
+        "hex": "#f5f0e6",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/noelle/ivory/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/refinement/noelle/ivory.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/ivory/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/ivory/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/ivory/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Taupe",
+        "hex": "#b9a38d",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/noelle/taupe/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/refinement/noelle/taupe.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/taupe/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/taupe/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/noelle/taupe/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      }
+    ],
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "New granny-square blanket concept. Size, yarn, availability and a fixed price must be confirmed before it can be ordered."
+  },
+  {
+    "id": "serein",
+    "name": "Serein",
+    "descriptor": "Texture, in quiet rhythm",
+    "description": "A geometric blanket with raised diamond lattice panels and a straight, wide textured border.",
+    "category": "blankets",
+    "priceFils": null,
+    "draftPrice": false,
+    "concept": true,
+    "newArrival": true,
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#efe5d5",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/serein/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/refinement/serein/cream.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/cream/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/cream/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/cream/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      },
+      {
+        "name": "Dusty Blue",
+        "hex": "#8b9fac",
+        "gallery": [
+          {
+            "src": "images/lunotte/galleries/serein/dusty-blue/1.jpg",
+            "generated": true,
+            "label": "AI-generated full layout"
+          },
+          {
+            "src": "images/lunotte/refinement/serein/dusty-blue.jpg",
+            "generated": true,
+            "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/dusty-blue/2.jpg",
+            "generated": true,
+            "label": "AI-generated folded view"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/dusty-blue/3.jpg",
+            "generated": true,
+            "label": "AI-generated stitch detail"
+          },
+          {
+            "src": "images/lunotte/galleries/serein/dusty-blue/4.jpg",
+            "generated": true,
+            "label": "AI-generated interior lifestyle"
+          }
+        ]
+      }
+    ],
+    "care": "Handle gently and avoid overloading or prolonged moisture. Exact cleaning instructions depend on the yarn and construction; contact LUNOTTE before washing.",
+    "dimensions": null,
+    "materials": null,
+    "details": "New geometric blanket concept. Size, yarn, availability and a fixed price must be confirmed before it can be ordered."
+  }
+]

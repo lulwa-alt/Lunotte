@@ -11,6 +11,89 @@ tags:
   - name: health
     description: Health operations
 paths:
+  /lunotte/catalog:
+    get:
+      operationId: getLunotteCatalog
+      tags: [lunotte]
+      responses:
+        "200":
+          description: Curated product catalogue
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/LunotteProduct" }
+  /lunotte/config:
+    get:
+      operationId: getLunotteConfig
+      tags: [lunotte]
+      responses:
+        "200":
+          description: Public store readiness and merchant settings
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LunotteConfig" }
+  /lunotte/quote:
+    post:
+      operationId: quoteLunotteCart
+      tags: [lunotte]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LunotteCartInput" }
+      responses:
+        "200":
+          description: Server calculated totals in integer fils
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LunotteQuote" }
+        "400":
+          $ref: "#/components/responses/LunotteError"
+  /lunotte/contact:
+    post:
+      operationId: sendLunotteMessage
+      tags: [lunotte]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LunotteMessageInput" }
+      responses:
+        "201":
+          description: Message delivered through configured email service
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LunotteMessageReceipt" }
+        "400":
+          $ref: "#/components/responses/LunotteError"
+        "503":
+          $ref: "#/components/responses/LunotteError"
+        "429":
+          $ref: "#/components/responses/LunotteError"
+  /lunotte/orders:
+    post:
+      operationId: placeLunotteOrder
+      tags: [lunotte]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LunotteOrderInput" }
+      responses:
+        "201":
+          description: Persisted Cash on Delivery order, not paid
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LunotteOrderReceipt" }
+        "400":
+          $ref: "#/components/responses/LunotteError"
+        "409":
+          $ref: "#/components/responses/LunotteError"
+        "503":
+          $ref: "#/components/responses/LunotteError"
+        "429":
+          $ref: "#/components/responses/LunotteError"
   /healthz:
     get:
       operationId: healthCheck
@@ -25,7 +108,163 @@ paths:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
 components:
+  responses:
+    LunotteError:
+      description: Validation failure or required merchant configuration
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error: { type: string }
   schemas:
+    LunotteImage:
+      type: object
+      required: [src, generated, label]
+      properties:
+        src: { type: string }
+        generated: { type: boolean }
+        label: { type: string }
+    LunotteColour:
+      type: object
+      required: [name, hex, gallery]
+      properties:
+        name: { type: string }
+        hex: { type: string }
+        gallery:
+          type: array
+          items: { $ref: "#/components/schemas/LunotteImage" }
+    LunotteProduct:
+      type: object
+      required: [id, name, descriptor, description, category, priceFils, draftPrice, concept, newArrival, colours, care, materials, dimensions, details]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        descriptor: { type: string }
+        description: { type: string }
+        category: { type: string, enum: [bags, blankets] }
+        priceFils: { type: [integer, "null"], minimum: 0 }
+        draftPrice: { type: boolean }
+        concept: { type: boolean }
+        newArrival: { type: boolean }
+        care: { type: string }
+        materials: { type: [string, "null"] }
+        dimensions: { type: [string, "null"] }
+        details: { type: string }
+        colours:
+          type: array
+          items: { $ref: "#/components/schemas/LunotteColour" }
+    LunottePaymentMethod:
+      type: object
+      required: [id, label]
+      properties:
+        id: { type: string, enum: [cod, knet, card, apple_pay, paypal] }
+        label: { type: string }
+    LunotteConfig:
+      type: object
+      required: [currency, slogan, pricesAreDraft, checkoutEnabled, paymentMethods, deliveryFeeFils, shippingText, returnsText, contactEnabled, instagramUrl, missingConfiguration]
+      properties:
+        currency: { type: string, enum: [KWD] }
+        slogan: { type: string }
+        pricesAreDraft: { type: boolean }
+        checkoutEnabled: { type: boolean }
+        paymentMethods:
+          type: array
+          items: { $ref: "#/components/schemas/LunottePaymentMethod" }
+        deliveryFeeFils: { type: [integer, "null"], minimum: 0 }
+        shippingText: { type: string }
+        returnsText: { type: string }
+        contactEnabled: { type: boolean }
+        instagramUrl: { type: [string, "null"] }
+        missingConfiguration:
+          type: array
+          items: { type: string }
+    LunotteCartLine:
+      type: object
+      additionalProperties: false
+      required: [productId, colour, quantity]
+      properties:
+        productId: { type: string, minLength: 1, maxLength: 80 }
+        colour: { type: string, minLength: 1, maxLength: 80 }
+        quantity: { type: integer, minimum: 1, maximum: 20 }
+    LunotteCartInput:
+      type: object
+      additionalProperties: false
+      required: [lines]
+      properties:
+        lines:
+          type: array
+          minItems: 1
+          maxItems: 40
+          items: { $ref: "#/components/schemas/LunotteCartLine" }
+    LunotteQuotedLine:
+      type: object
+      required: [productId, colour, quantity, name, unitPriceFils, lineTotalFils]
+      properties:
+        productId: { type: string }
+        colour: { type: string }
+        quantity: { type: integer }
+        name: { type: string }
+        unitPriceFils: { type: integer }
+        lineTotalFils: { type: integer }
+    LunotteQuote:
+      type: object
+      required: [lines, subtotalFils, deliveryFeeFils, totalFils, currency, checkoutEnabled, reasons]
+      properties:
+        lines:
+          type: array
+          items: { $ref: "#/components/schemas/LunotteQuotedLine" }
+        subtotalFils: { type: integer }
+        deliveryFeeFils: { type: [integer, "null"] }
+        totalFils: { type: [integer, "null"] }
+        currency: { type: string, enum: [KWD] }
+        checkoutEnabled: { type: boolean }
+        reasons:
+          type: array
+          items: { type: string }
+    LunotteMessageInput:
+      type: object
+      additionalProperties: false
+      required: [name, email, message]
+      properties:
+        name: { type: string, minLength: 2, maxLength: 100 }
+        email: { type: string, format: email, maxLength: 254 }
+        message: { type: string, minLength: 10, maxLength: 5000 }
+        website: { type: string, maxLength: 0 }
+    LunotteMessageReceipt:
+      type: object
+      required: [id, message]
+      properties:
+        id: { type: string }
+        message: { type: string }
+    LunotteOrderInput:
+      type: object
+      additionalProperties: false
+      required: [lines, name, phone, address, country, paymentMethod, idempotencyKey, expectedTotalFils]
+      properties:
+        lines:
+          type: array
+          minItems: 1
+          maxItems: 40
+          items: { $ref: "#/components/schemas/LunotteCartLine" }
+        name: { type: string, minLength: 2, maxLength: 100 }
+        phone: { type: string, pattern: '^\+?[0-9 ()-]{8,20}$' }
+        address: { type: string, minLength: 12, maxLength: 1000 }
+        country: { type: string, enum: [KW] }
+        paymentMethod: { type: string, enum: [cod] }
+        idempotencyKey: { type: string, format: uuid }
+        expectedTotalFils: { type: integer, minimum: 0 }
+    LunotteOrderReceipt:
+      type: object
+      required: [orderNumber, paymentStatus, paymentMethod, totalFils, currency, message]
+      properties:
+        orderNumber: { type: string }
+        paymentStatus: { type: string, enum: [awaiting_payment] }
+        paymentMethod: { type: string, enum: [cod] }
+        totalFils: { type: integer }
+        currency: { type: string, enum: [KWD] }
+        message: { type: string }
     HealthStatus:
       type: object
       properties:

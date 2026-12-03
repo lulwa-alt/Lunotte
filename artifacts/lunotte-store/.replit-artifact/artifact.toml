@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "LUNOTTE Boutique"
+description = "The existing LUNOTTE boutique refined into a responsive shopping experience for crochet bags and blankets, preserving its approved identity and photography with honest checkout configuration."
+version = "1.0.0"
+id = "artifacts/lunotte-store"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19177
+
+[services.development]
+run = "pnpm --filter @workspace/lunotte-store run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/lunotte-store", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/lunotte-store/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19177"
+BASE_PATH = "/"

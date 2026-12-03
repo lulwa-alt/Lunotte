@@ -21,6 +21,17 @@
   padding: 8px 0;
   background: transparent;
   font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: clamp(124px, 13vw, 174px);
+}
+
+.lunotte-refined .wordmark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53px;
 }
 
 .lunotte-refined .product-card {
@@ -220,6 +231,88 @@
   background: #eee6db;
 }
 
+.lunotte-refined .detail-back {
+  grid-column: 1 / -1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 -23px;
+  padding: 10px 0;
+  border: 0;
+  background: transparent;
+  color: var(--l-wine);
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.lunotte-refined .detail-back span {
+  font-size: 18px;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.lunotte-refined .detail-back:hover span {
+  transform: translateX(-4px);
+}
+
+.lunotte-refined .concept-label {
+  display: inline-block;
+  color: #786b61;
+  font-size: 9px;
+  line-height: 1.55;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.lunotte-refined .detail-concept-label {
+  display: block;
+  margin: 0 0 13px;
+}
+
+.lunotte-refined .product-meta .concept-label {
+  margin-top: 7px;
+}
+
+.lunotte-refined .cart-product-link {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.lunotte-refined .cart-name-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lunotte-refined .cart-name-link:hover {
+  color: var(--l-wine);
+}
+
+.lunotte-refined .footer-wordmark {
+  display: block;
+  width: 154px;
+  height: 57px;
+  background: currentColor;
+  -webkit-mask: url("/__mockup/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
+  mask: url("/__mockup/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
+}
+
+.lunotte-refined .footer-brand {
+  color: var(--l-ivory);
+}
+
 .lunotte-refined .cart-quantity button {
   width: 34px;
   height: 34px;
@@ -268,6 +361,15 @@
 }
 
 @media (max-width: 680px) {
+  .lunotte-refined .wordmark {
+    min-width: 116px;
+    max-width: 130px;
+  }
+
+  .lunotte-refined .wordmark img {
+    max-height: 44px;
+  }
+
   .lunotte-refined.is-home .header {
     height: 70px;
     padding-inline: 5%;
@@ -348,6 +450,15 @@
 
   .lunotte-refined .detail-panel {
     padding-top: 8px;
+  }
+
+  .lunotte-refined .detail-back {
+    margin-bottom: -2px;
+  }
+
+  .lunotte-refined .footer-wordmark {
+    width: 132px;
+    height: 49px;
   }
 }
 

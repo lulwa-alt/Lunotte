@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import "./_group.css";
 import "./lunotte-refined.css";
+import { useBoutiqueHistory } from "./_useBoutiqueHistory";
 
 type GalleryImage = { src: string; generated?: boolean };
 type Colour = { name: string; hex: string; gallery: GalleryImage[] };
@@ -10,6 +11,7 @@ type Product = {
   descriptor: string;
   description: string;
   colours: Colour[];
+  concept?: boolean;
 };
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 
@@ -19,6 +21,11 @@ const generated = (name: string): GalleryImage => ({
   generated: true,
 });
 const original = (name: string): GalleryImage => ({ src: img(name) });
+const conceptColour = (id: string, name: string, hex: string): Colour => ({
+  name,
+  hex,
+  gallery: [{ src: img(`new-designs/${id}/${name.toLowerCase().replaceAll(" ", "-")}.jpg`), generated: true }],
+});
 
 const products: Product[] = [
   {
@@ -85,6 +92,48 @@ const products: Product[] = [
       { name: "Lilac", hex: "#a69ab1", gallery: [generated("tote/lilac")] },
     ],
   },
+  {
+    id: "celeste",
+    name: "Céleste",
+    descriptor: "A crescent, softly sculpted",
+    description: "A sculptural crescent shoulder bag worked in dense herringbone crochet, finished with a short, softly plump tubular strap.",
+    concept: true,
+    colours: [
+      conceptColour("celeste", "Burgundy", "#642d3d"),
+      conceptColour("celeste", "Black", "#252321"),
+      conceptColour("celeste", "Chocolate", "#50352f"),
+      conceptColour("celeste", "Cream", "#efe5d5"),
+      conceptColour("celeste", "Sage", "#89917b"),
+    ],
+  },
+  {
+    id: "bijou",
+    name: "Bijou",
+    descriptor: "A little occasion, beautifully made",
+    description: "A petite trapezoid evening bag shaped in scalloped shell crochet, with polished dark walnut oval ring handles.",
+    concept: true,
+    colours: [
+      conceptColour("bijou", "Cream", "#efe5d5"),
+      conceptColour("bijou", "Black", "#252321"),
+      conceptColour("bijou", "Chocolate", "#50352f"),
+      conceptColour("bijou", "Burgundy", "#642d3d"),
+      conceptColour("bijou", "Dusty Rose", "#b98482"),
+    ],
+  },
+  {
+    id: "margot",
+    name: "Margot",
+    descriptor: "An architectural everyday",
+    description: "An upright cylindrical bucket silhouette in raised waffle-grid crochet, carried by a long, flat crossbody strap.",
+    concept: true,
+    colours: [
+      conceptColour("margot", "Chocolate", "#50352f"),
+      conceptColour("margot", "Black", "#252321"),
+      conceptColour("margot", "Cream", "#efe5d5"),
+      conceptColour("margot", "Burgundy", "#642d3d"),
+      conceptColour("margot", "Navy", "#20283a"),
+    ],
+  },
 ];
 const navItems = ["Home", "Shop All", "Crochet Bags", "Crochet Blankets", "About", "Contact"];
 const viewFor = (label: string) => label === "About" ? "about" : label === "Contact" ? "contact" : label.toLowerCase().replaceAll(" ", "-");
@@ -110,17 +159,29 @@ function readCart(): CartLine[] {
 }
 
 export function Boutique() {
-  const [view, setView] = useState("home");
-  const [activeProductId, setActiveProductId] = useState("structured");
-  const [selectedColour, setSelectedColour] = useState("Chocolate");
+  const requestedPage = new URLSearchParams(window.location.search).get("page") ?? "";
+  const requestedProduct = requestedPage.startsWith("product:")
+    ? products.find((product) => product.id === requestedPage.slice(8))
+    : undefined;
+  const [activeProductId, setActiveProductId] = useState(requestedProduct?.id ?? "structured");
+  const [selectedColour, setSelectedColour] = useState(requestedProduct?.colours[0].name ?? "Chocolate");
   const [quantity, setQuantity] = useState(1);
   const [cart, setCart] = useState<CartLine[]>([]);
   const [cartReady, setCartReady] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [galleryIndex, setGalleryIndex] = useState(0);
   const [added, setAdded] = useState(false);
-  const [newsletterMsg, setNewsletterMsg] = useState("");
   const [contactMsg, setContactMsg] = useState("");
+  const restoreHistory = useCallback((payload?: { colour?: string; quantity?: number; galleryIndex?: number }) => {
+    if (payload?.colour) setSelectedColour(payload.colour);
+    if (typeof payload?.quantity === "number") setQuantity(payload.quantity);
+    if (typeof payload?.galleryIndex === "number") setGalleryIndex(payload.galleryIndex);
+  }, []);
+  const isValidView = useCallback((candidate: string) =>
+    ["home", "shop-all", "crochet-bags", "crochet-blankets", "about", "contact", "cart"].includes(candidate) ||
+    (candidate.startsWith("product:") && products.some((product) => product.id === candidate.slice(8))),
+  []);
+  const { view, navigate, back, replaceEntry } = useBoutiqueHistory(isValidView, restoreHistory);
   const activeProduct = products.find((product) => product.id === activeProductId) ?? products[0];
   const selected = activeProduct.colours.find((colour) => colour.name === selectedColour) ?? activeProduct.colours[0];
   const gallery = selected.gallery;
@@ -139,9 +200,17 @@ export function Boutique() {
     }
   }, [cart, cartReady]);
   useEffect(() => {
-    setGalleryIndex(0);
+    if (!view.startsWith("product:")) return;
+    const productId = view.slice(8);
+    const product = products.find((entry) => entry.id === productId);
+    if (!product) return;
+    setActiveProductId(productId);
+    setSelectedColour((colour) => product.colours.some((entry) => entry.name === colour) ? colour : product.colours[0].name);
     setAdded(false);
-  }, [activeProductId, selectedColour]);
+  }, [view]);
+  useEffect(() => {
+    replaceEntry(view.startsWith("product:") ? { colour: selectedColour, quantity, galleryIndex } : undefined);
+  }, [view, selectedColour, quantity, galleryIndex, replaceEntry]);
   useEffect(() => {
     if (!view.startsWith("product:")) return;
     // Warm each colour gallery when opening a product so swatches feel immediate.
@@ -155,16 +224,19 @@ export function Boutique() {
 
   const cartCount = useMemo(() => cart.reduce((sum, line) => sum + line.quantity, 0), [cart]);
   const go = (next: string) => {
-    setView(next);
+    navigate(next);
     setMenuOpen(false);
     setAdded(false);
-    window.scrollTo({ top: 0, behavior: "smooth" });
   };
-  const openProduct = (product: Product) => {
+  const openProduct = (product: Product, selection?: Pick<CartLine, "colour" | "quantity">) => {
     setActiveProductId(product.id);
-    setSelectedColour(product.colours.find((colour) => colour.gallery.length)?.name ?? product.colours[0].name);
+    setSelectedColour(
+      product.colours.find((colour) => colour.name === selection?.colour)?.name ??
+      product.colours.find((colour) => colour.gallery.length)?.name ??
+      product.colours[0].name,
+    );
     setGalleryIndex(0);
-    setQuantity(1);
+    setQuantity(selection?.quantity ?? 1);
     go(`product:${product.id}`);
   };
   const addToCart = () => {
@@ -202,7 +274,7 @@ export function Boutique() {
           <img src={photo.src} alt={`${product.name} in ${defaultColour.name}`} />
           <span className="card-tag">Handmade crochet</span>
         </div>
-        <div className="product-meta"><h3>{product.name}</h3><p>Price to be confirmed</p></div>
+        <div className="product-meta"><h3>{product.name}</h3><p>Price to be confirmed</p>{product.concept && <span className="concept-label">AI-generated design concept</span>}</div>
       </article>
     );
   };
@@ -216,7 +288,7 @@ export function Boutique() {
     {view !== "home" && <div className="announcement">Small-batch crochet · Made by hand, chosen by you</div>}
     <header className="header">
       <button className="mobile-toggle" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "×" : "☰"}</button>
-      <button className="wordmark" aria-label="LUNOTTE home" onClick={() => go("home")}>LUNOTTE</button>
+      <button className="wordmark" aria-label="LUNOTTE home" onClick={() => go("home")}><img src="/__mockup/images/lunotte/lunotte-script-wordmark.svg" alt="LUNOTTE" /></button>
       {nav}
       <div className="header-tools">
         <button className="header-action" onClick={() => go("shop-all")}>Discover</button>
@@ -239,13 +311,14 @@ export function Boutique() {
     </main>}
 
     {(view === "shop-all" || view === "crochet-bags") && <main className="page">
-      <section className="catalog-head"><span className="eyebrow">The collection</span><h1 className="page-title serif">{view === "shop-all" ? "Shop all" : "Crochet bags"}</h1><p>Four distinct silhouettes. One considered approach to handwork.</p></section>
+      <section className="catalog-head"><span className="eyebrow">The collection</span><h1 className="page-title serif">{view === "shop-all" ? "Shop all" : "Crochet bags"}</h1><p>{products.length} distinct silhouettes. One considered approach to handwork.</p></section>
       <section className="catalog-body"><div className="product-grid">{products.map(productCard)}</div></section>
     </main>}
 
     {view === "crochet-blankets" && <main className="page editorial"><span className="eyebrow">Coming soon</span><h1 className="serif">A new kind of comfort.</h1><p>Our crochet blanket collection is in the making. We’ll share more when the pieces are ready. For now, explore the bags that are available to preview.</p><button className="button-primary" onClick={() => go("crochet-bags")}>Discover the bags</button></main>}
 
     {view.startsWith("product:") && <main className="page product-detail">
+      <button className="detail-back" onClick={back} aria-label="Go back to the previous page"><span aria-hidden="true">←</span> Back</button>
       <div className="detail-gallery">
         <div className="detail-image">
           <img key={currentImage.src} src={currentImage.src} alt={`${activeProduct.name} in ${selectedColour}${gallery.length > 1 ? `, photograph ${galleryIndex + 1} of ${gallery.length}` : ""}`} />
@@ -260,9 +333,10 @@ export function Boutique() {
             <img src={image.src} alt="" />
           </button>)}
         </div>}
-        {currentImage.generated && <p className="generated-note">AI-generated colour preview — actual yarn colour may vary</p>}
+        {activeProduct.concept && <p className="generated-note">AI-generated design concept · preview imagery, not physical inventory</p>}
+        {!activeProduct.concept && currentImage.generated && <p className="generated-note">AI-generated colour preview — actual yarn colour may vary</p>}
       </div>
-      <section className="detail-panel"><span className="eyebrow">{activeProduct.descriptor}</span><h1 className="serif">{activeProduct.name}</h1><p className="price-note">Price to be confirmed</p>
+      <section className="detail-panel">{activeProduct.concept && <p className="concept-label detail-concept-label">AI-generated design concept · not physical inventory</p>}<span className="eyebrow">{activeProduct.descriptor}</span><h1 className="serif">{activeProduct.name}</h1><p className="price-note">Price to be confirmed</p>
         <p className="detail-description">{activeProduct.description}</p>
         <span className="label">Choose a colour · {selectedColour}</span>
         <div className="swatches">{activeProduct.colours.map((colour) => <button className={`swatch ${selectedColour === colour.name ? "selected" : ""}`} key={colour.name}
@@ -281,8 +355,8 @@ export function Boutique() {
           const colour = product.colours.find((item) => item.name === line.colour)!;
           const thumbnail = colour.gallery[0];
           return <div className="cart-row" key={line.key}>
-            <img className="cart-thumb" src={thumbnail.src} alt={`${product.name} in ${line.colour}`} />
-            <div><h3>{product.name}</h3><p>Colour: {line.colour}</p><p>Price to be confirmed</p>{thumbnail.generated && <p className="generated-cart-note">AI-generated colour preview — actual yarn colour may vary</p>}</div>
+            <button className="cart-product-link" onClick={() => openProduct(product, line)} aria-label={`View ${product.name} details`}><img className="cart-thumb" src={thumbnail.src} alt="" /></button>
+            <div><button className="cart-name-link" onClick={() => openProduct(product, line)}>{product.name}</button><p>Colour: {line.colour}</p><p>Price to be confirmed</p>{product.concept && <p className="generated-cart-note">AI-generated design concept — not physical inventory</p>}{!product.concept && thumbnail.generated && <p className="generated-cart-note">AI-generated colour preview — actual yarn colour may vary</p>}</div>
             <div className="cart-quantity"><button aria-label={`Decrease ${product.name} ${line.colour} quantity`} onClick={() => line.quantity === 1 ? setCart((items) => items.filter((item) => item.key !== line.key)) : updateLine(line.key, line.quantity - 1)}>−</button><span aria-live="polite">{line.quantity}</span><button aria-label={`Increase ${product.name} ${line.colour} quantity`} onClick={() => updateLine(line.key, line.quantity + 1)}>+</button></div>
             <button className="remove-button" aria-label={`Remove ${product.name} in ${line.colour}`} onClick={() => setCart((items) => items.filter((item) => item.key !== line.key))}>Remove</button>
           </div>;
@@ -302,7 +376,7 @@ export function Boutique() {
       </form>
     </main>}
 
-    <footer className="footer"><div className="footer-top"><div><div className="footer-brand">LUNOTTE</div><p>Handmade crochet bags and blankets, with a distinctively personal touch.</p></div>
+    <footer className="footer"><div className="footer-top"><div><div className="footer-brand" role="img" aria-label="LUNOTTE"><span className="footer-wordmark" /></div><p>Handmade crochet bags and blankets, with a distinctively personal touch.</p></div>
       <div className="footer-links">{navItems.slice(1).map((item) => <button key={item} onClick={() => go(viewFor(item))}>{item}</button>)}<button onClick={() => go("cart")}>Shopping bag</button></div></div>
       <div className="copyright">© LUNOTTE · Design preview</div>
     </footer>

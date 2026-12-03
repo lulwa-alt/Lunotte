@@ -15,7 +15,7 @@ The user's official product names are Colette (structured handle bag), Daisy (gr
 
 **How to apply:** Keep colour variants within each product. Use the supplied photos as primary photography. Never fake colours with CSS filters; generated colours must be marked as visual previews. Do not invent prices. The user requested the initial design preview before publication and explicitly said not to publish.
 
-Refine the existing boutique rather than rebuilding it. Preserve the current logo, typography, and beige/burgundy identity. The homepage should be a minimal fashion-brand landing page with one full-width hero, “Handmade, Made Yours.”, a short introduction, and SHOP NOW leading directly to Shop All; product grids and carousels belong off the homepage.
+Refine the existing boutique rather than rebuilding it. Preserve the typography and beige/burgundy identity. The homepage should be a minimal fashion-brand landing page with one full-width hero, “Handmade, Made Yours.”, a short introduction, and SHOP NOW leading directly to Shop All; product grids and carousels belong off the homepage.
 
 **Why:** The user explicitly distinguished a luxury landing page from a product catalogue.
 
@@ -26,3 +26,15 @@ For the homepage campaign photograph, preserve the user's uploaded image unchang
 **Why:** The user explicitly requested the supplied photograph as the hero with its original quality and appearance.
 
 **How to apply:** Keep the site header wordmark as LUNOTTE even though the uploaded image itself contains “Lunott” lettering. Do not silently retouch that lettering.
+
+The requested wordmark is elegant connected cursive handwriting, with a crochet-inspired yarn knot or loop integrated into the letter O itself, not beside it. Use it consistently in navigation and footer.
+
+**Why:** The user explicitly requested a new sophisticated script identity, replacing the earlier wordmark.
+
+**How to apply:** Keep the word readable and avoid childish handwriting, excessive flourishes, or a separate yarn ornament.
+
+The original four products, names, photographs and colour variants must remain when expanding the collection. New bag designs must differ in silhouette, crochet construction, and handles or straps, not merely colour.
+
+**Why:** The user explicitly requested three genuinely new designs without removing existing working features.
+
+**How to apply:** Keep generated designs clearly identified as concepts in the unpublished preview. Product Back buttons should restore the actual previous browsing page and position, with Shop All only as the no-history fallback.

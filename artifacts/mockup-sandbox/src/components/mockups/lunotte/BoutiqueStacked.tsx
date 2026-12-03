@@ -8,7 +8,7 @@ type CartLine = { key: string; productId: string; colour: string; quantity: numb
 const image = (name: string) => `/__mockup/images/lunotte/${name}`;
 const products: Product[] = [
   {
-    id: "structured", name: "Structured Handle Bag", descriptor: "A considered silhouette",
+    id: "structured", name: "Colette", descriptor: "Structured handle clutch",
     description: "A sculptural crochet bag with a defined body and distinctive rounded handles. Each piece brings a tactile finish to everyday dressing.",
     colours: [
       { name: "Chocolate", hex: "#50352f", image: image("structured-chocolate.png") },
@@ -20,7 +20,7 @@ const products: Product[] = [
     photos: [image("structured-chocolate.png"), image("structured-burgundy.png"), image("structured-cream.png"), image("structured-navy.png")],
   },
   {
-    id: "granny", name: "Granny Square Shoulder Bag", descriptor: "A modern heirloom",
+    id: "granny", name: "Daisy", descriptor: "White granny square shoulder bag",
     description: "A generous shoulder silhouette made distinctive by the timeless geometry of granny squares. A softly expressive piece with a hand-worked feel.",
     colours: [
       { name: "Cream", hex: "#e8ddcb", image: image("granny-cream.png") },
@@ -30,7 +30,7 @@ const products: Product[] = [
     ], photos: [image("granny-cream.png")],
   },
   {
-    id: "drawstring", name: "Crochet Drawstring Bag", descriptor: "Soft shape, defined detail",
+    id: "drawstring", name: "The Bloom", descriptor: "Soft shape, defined detail",
     description: "A relaxed drawstring shape with a gathered opening and easy, tactile character. Designed to move naturally from day plans to evening.",
     colours: [
       { name: "Burgundy", hex: "#642d3d", image: image("drawstring-burgundy.png") },
@@ -40,7 +40,7 @@ const products: Product[] = [
     ], photos: [image("drawstring-burgundy.png"), image("drawstring-blue.png"), image("drawstring-chocolate.png")],
   },
   {
-    id: "tote", name: "Crochet Tote Bag", descriptor: "Room for the everyday",
+    id: "tote", name: "The Beach Bag", descriptor: "Room for the everyday",
     description: "A generously proportioned crochet tote with a bright, joyful presence. The hand-worked texture makes a familiar shape feel entirely personal.",
     colours: [
       { name: "Bright Pink", hex: "#e84d96", image: image("tote-pink.png") },
@@ -59,9 +59,7 @@ export function BoutiqueStacked() {
   const [quantity, setQuantity] = useState(1);
   const [cart, setCart] = useState<CartLine[]>([]);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [carousel, setCarousel] = useState(0);
   const [added, setAdded] = useState(false);
-  const [newsletterMsg, setNewsletterMsg] = useState("");
   const [contactMsg, setContactMsg] = useState("");
   const active = products.find((item) => item.id === activeId) ?? products[0];
   const selected = active.colours.find((item) => item.name === colourName) ?? active.colours[0];
@@ -108,8 +106,8 @@ export function BoutiqueStacked() {
   return <div className="boutique-stacked">
     <div className="bs-announcement">Small-batch crochet <i /> Made by hand, chosen by you</div>
     <header className="bs-header">
-      <button className="bs-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? "Close" : "Menu"}</button>
-      <button className="bs-wordmark" onClick={() => go("home")}>LUNOTTE<span>STUDIO</span></button>
+      <button className="bs-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen}>{menuOpen ? "Close" : "Menu"}</button>
+      <button className="bs-wordmark" onClick={() => go("home")} aria-label="LUNOTTE home">LUNOTTE</button>
       <nav className={menuOpen ? "bs-nav bs-nav-open" : "bs-nav"}>
         {links.map((label, index) => <button className={index === 0 && view === "home" ? "active" : ""} key={label} onClick={() => go(route(label))}><span>0{index + 1}</span>{label}</button>)}
       </nav>
@@ -117,35 +115,15 @@ export function BoutiqueStacked() {
     </header>
 
     {view === "home" && <main className="bs-main">
-      <section className="bs-hero">
-        <div className="bs-hero-image"><img src={image("structured-chocolate.png")} alt="Structured crochet handle bag in chocolate" /><span className="bs-image-note">01 / THE EVERYDAY OBJECT</span></div>
-        <div className="bs-hero-copy">
-          <span className="bs-kicker">A little luxury, made slowly</span>
-          <h1>Made by hand.<br /><em>Chosen by you.</em></h1>
-          <div className="bs-hero-bottom"><p>Distinctive crochet pieces, thoughtfully made for the way you choose to carry your day.</p><button className="bs-link-button" onClick={() => go("shop-all")}>Shop the collection <span>↗</span></button></div>
-          <span className="bs-hero-number">01—04</span>
-        </div>
+      <section className="bs-campaign-hero" aria-label="LUNOTTE crochet collection campaign">
+        <img src={image("boutique-stacked-hero.png")} alt="LUNOTTE crochet bags in burgundy, dusty blue, ivory, chocolate and navy, arranged in a warm studio" />
       </section>
-
-      <section className="bs-edit">
-        <div className="bs-section-intro"><span className="bs-kicker">The LUNOTTE edit / 01</span><h2>Pieces to<br /><em>keep close.</em></h2><p>Four silhouettes. The small details make them yours.</p><div className="bs-controls"><button onClick={() => setCarousel((carousel + products.length - 1) % products.length)} aria-label="Previous products">←</button><span>0{carousel + 1} / 04</span><button onClick={() => setCarousel((carousel + 1) % products.length)} aria-label="Next products">→</button></div></div>
-        <div className="bs-feature-products">
-          {card(products[carousel], carousel)}
-          <div className="bs-secondary-products">{[1, 2].map((step) => card(products[(carousel + step) % products.length], (carousel + step) % products.length))}</div>
-        </div>
+      <section className="bs-campaign-copy">
+        <span className="bs-kicker">Handmade crochet · LUNOTTE</span>
+        <h1>Made by hand.<br /><em>Made yours.</em></h1>
+        <p>Considered crochet, made to feel like your own.</p>
+        <button className="bs-shop-now" onClick={() => go("shop-all")}>Shop now <span aria-hidden="true">↗</span></button>
       </section>
-
-      <section className="bs-craft">
-        <div className="bs-craft-image"><img src={image("granny-cream.png")} alt="Cream granny square shoulder bag, handmade crochet" /><span>HANDWORK, IN EVERY LOOP</span></div>
-        <div className="bs-craft-copy"><span className="bs-kicker">Made slowly, kept longer</span><h2>Texture you can feel.<br /><em>Character you can keep.</em></h2><p>Every loop and stitch brings a little individuality to the finished piece. LUNOTTE brings the intimacy of handwork into a more considered, quietly confident wardrobe.</p><button className="bs-link-button" onClick={() => go("about")}>The LUNOTTE story <span>↗</span></button><b className="bs-craft-mark">L.</b></div>
-      </section>
-
-      <section className="bs-collection">
-        <div className="bs-collection-top"><span className="bs-kicker">A closer look / 02</span><h2>The collection,<br /><em>in good company.</em></h2><button className="bs-link-button" onClick={() => go("crochet-bags")}>Explore crochet bags <span>↗</span></button></div>
-        <div className="bs-collection-grid">{products.map((product, index) => card(product, index))}</div>
-      </section>
-
-      <section className="bs-newsletter"><div><span className="bs-kicker">Notes from LUNOTTE</span><h2>A softer kind<br />of update.</h2></div><div className="bs-news-copy"><p>Leave your email to save your interest in the LUNOTTE journal.</p><form onSubmit={(event) => { event.preventDefault(); const email = String(new FormData(event.currentTarget).get("email") ?? "").trim(); if (!email) return; const saved = JSON.parse(localStorage.getItem("lunotte-demo-interest") ?? "[]") as string[]; if (!saved.includes(email)) localStorage.setItem("lunotte-demo-interest", JSON.stringify([...saved, email])); setNewsletterMsg("Saved in this browser demo. No email was sent."); }}><input name="email" type="email" placeholder="Your email address" aria-label="Your email address" required /><button type="submit">Keep me posted <span>↗</span></button></form><small>{newsletterMsg || "Preview form only — no mailing list is connected."}</small></div></section>
     </main>}
 
     {(view === "shop-all" || view === "crochet-bags") && <main className="bs-main bs-catalog"><span className="bs-kicker">The collection / 04 pieces</span><h1>{view === "shop-all" ? "Shop all" : "Crochet bags"}<em>, made slowly.</em></h1><p className="bs-catalog-lead">Four distinct silhouettes. One considered approach to handwork.</p><div className="bs-collection-grid">{products.map((product, index) => card(product, index))}</div></main>}

@@ -23,7 +23,7 @@ const original = (name: string): GalleryImage => ({ src: img(name) });
 const products: Product[] = [
   {
     id: "structured",
-    name: "Structured Handle Bag",
+    name: "Colette",
     descriptor: "A considered silhouette",
     description:
       "A sculptural crochet bag with a defined body and distinctive rounded handles. Each piece brings a tactile finish to everyday dressing.",
@@ -42,7 +42,7 @@ const products: Product[] = [
   },
   {
     id: "granny",
-    name: "Granny Square Shoulder Bag",
+    name: "Daisy",
     descriptor: "A modern heirloom",
     description:
       "A generous shoulder silhouette made distinctive by the timeless geometry of granny squares. A softly expressive piece with a hand-worked feel.",
@@ -57,7 +57,7 @@ const products: Product[] = [
   },
   {
     id: "drawstring",
-    name: "Crochet Drawstring Bag",
+    name: "The Bloom",
     descriptor: "Soft shape, defined detail",
     description:
       "A relaxed drawstring shape with a gathered opening and easy, tactile character. Designed to move naturally from day plans to evening.",
@@ -72,7 +72,7 @@ const products: Product[] = [
   },
   {
     id: "tote",
-    name: "Crochet Tote Bag",
+    name: "The Beach Bag",
     descriptor: "Room for the everyday",
     description:
       "A generously proportioned crochet tote with a bright, joyful presence. The hand-worked texture makes a familiar shape feel entirely personal.",
@@ -227,7 +227,7 @@ export function Boutique() {
     {view === "home" && <main className="page home-page">
       <section className="hero">
         <div className="hero-image">
-          <img src={img("structured-chocolate.png")} alt="A single structured crochet handle bag in chocolate" />
+          <img src={img("lunotte-boutique-campaign.png")} alt="LUNOTTE handmade crochet bags in burgundy, dusty blue, ivory, chocolate and navy, arranged in the uploaded campaign photograph" />
         </div>
         <div className="hero-copy">
           <span className="eyebrow">LUNOTTE · Handmade crochet</span>

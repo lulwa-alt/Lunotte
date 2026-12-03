@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap');
 
 .boutique-stacked {
-  --bs-ink: #332c29;
+  --bs-ink: #3d302c;
   --bs-wine: #642d3d;
-  --bs-paper: #faf7f1;
-  --bs-sand: #eee6dc;
-  --bs-clay: #d9c8b6;
+  --bs-paper: #fffdf9;
+  --bs-sand: #f5efe5;
+  --bs-clay: #d8c5ae;
   --bs-muted: #82766b;
   background: var(--bs-paper);
   color: var(--bs-ink);
@@ -32,6 +32,66 @@
 .bs-menu { display:none; }
 .bs-main { animation:bs-in .42s ease both; }
 @keyframes bs-in { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+.bs-campaign-hero {
+  width:100%;
+  overflow:hidden;
+  background:#f3d9d2;
+  line-height:0;
+}
+.bs-campaign-hero img {
+  width:100%;
+  height:auto;
+  max-height:calc(100svh - 88px);
+  object-fit:contain;
+  object-position:center;
+}
+.bs-campaign-copy {
+  min-height:280px;
+  padding:50px 24px 62px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:var(--bs-paper);
+}
+.bs-campaign-copy .bs-kicker {
+  margin-bottom:16px;
+}
+.bs-campaign-copy h1 {
+  margin:0;
+  color:var(--bs-wine);
+  font:400 clamp(40px,5vw,64px)/1.05 "Playfair Display",Georgia,serif;
+  letter-spacing:-.035em;
+}
+.bs-campaign-copy h1 em { font-weight:400; }
+.bs-campaign-copy p {
+  margin:16px 0 24px;
+  color:var(--bs-muted);
+  font-size:12px;
+  line-height:1.7;
+}
+.bs-shop-now {
+  min-width:148px;
+  padding:15px 23px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  border:1px solid var(--bs-wine);
+  background:var(--bs-wine);
+  color:#fffdf9;
+  font-size:9px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  transition:background .2s ease, transform .2s ease;
+}
+.bs-shop-now:hover { background:#4d202e; transform:translateY(-2px); }
+.bs-shop-now span { font-size:14px; }
+.boutique-stacked button:focus-visible {
+  outline:2px solid var(--bs-wine);
+  outline-offset:4px;
+}
 .bs-hero { display:grid; grid-template-columns:1.07fr .93fr; min-height:670px; padding:38px 5.5% 70px; gap:0; position:relative; }
 .bs-hero-image { position:relative; min-height:560px; background:var(--bs-sand); overflow:hidden; }
 .bs-hero-image img { height:100%; position:absolute; inset:0; object-fit:cover; object-position:center 47%; }
@@ -169,6 +229,18 @@
   .bs-menu { display:block; justify-self:start; padding:8px 0; color:var(--bs-wine); font-size:8px; letter-spacing:.1em; text-transform:uppercase; }
   .bs-wordmark { justify-self:center; font-size:18px; text-align:center; }
   .bs-wordmark span { font-size:6px; }
+  .bs-campaign-hero img {
+    max-height:none;
+    width:100%;
+    height:auto;
+    object-fit:contain;
+  }
+  .bs-campaign-copy {
+    min-height:260px;
+    padding:42px 20px 52px;
+  }
+  .bs-campaign-copy h1 { font-size:clamp(39px,11vw,52px); }
+  .bs-campaign-copy p { max-width:280px; }
   .bs-bag { font-size:8px; }
   .bs-nav { display:none; position:absolute; top:68px; left:0; right:0; padding:18px 7% 23px; background:var(--bs-paper); border-bottom:1px solid #e9e1d7; flex-direction:column; align-items:stretch; gap:0; }
   .bs-nav-open { display:flex; }

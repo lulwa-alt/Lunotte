@@ -1,0 +1,1 @@
+- [LUNOTTE product and launch rules](lunotte-product.md) — four bag designs, honest colour previews and pricing, design approval before publication.

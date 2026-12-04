@@ -16,9 +16,9 @@ export interface SceneDetails {
 }
 
 export const SCENE_DETAILS: Record<string, SceneDetails> = {
-  scene1: { title: 'Feel the Making', filePath: 'src/components/video/scenes/Scene1.tsx' },
-  scene2: { title: 'Collection Forms', filePath: 'src/components/video/scenes/Scene2.tsx' },
-  scene3: { title: 'The Weave', filePath: 'src/components/video/scenes/Scene3.tsx' },
-  scene4: { title: 'Made to Be Carried', filePath: 'src/components/video/scenes/Scene4.tsx' },
-  scene5: { title: 'LUNOTTE Signature', filePath: 'src/components/video/scenes/Scene5.tsx' },
+  scene1: { title: 'A Quieter Kind of Luxury', filePath: 'src/components/video/scenes/Scene1.tsx' },
+  scene2: { title: 'Made to Be Carried', filePath: 'src/components/video/scenes/Scene2.tsx' },
+  scene3: { title: 'Every Detail Matters', filePath: 'src/components/video/scenes/Scene3.tsx' },
+  scene4: { title: 'The Collection', filePath: 'src/components/video/scenes/Scene4.tsx' },
+  scene5: { title: 'LUNOTTE', filePath: 'src/components/video/scenes/Scene5.tsx' },
 };

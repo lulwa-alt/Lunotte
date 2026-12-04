@@ -1,107 +1,111 @@
-# LUNOTTE — Where Every Detail Matters
+# LUNOTTE — 20-second fashion campaign
 
 ## Director's treatment
-- **Promise:** A handmade piece can feel quietly unforgettable when every small decision is visible.
-- **Identity:** LUNOTTE's burgundy wordmark, warm blush plaster, porcelain cream, midnight navy, and restrained garnet. Editorial fashion serif against measured, widely tracked sans-serif.
-- **Hero:** Real LUNOTTE crochet bags, shown in the supplied campaign photography; tactile yarn and the silhouette remain the story.
-- **Motion:** Macro-to-wide lens pulls, stitched-line tracing, and aperture/shape match cuts that carry a crochet loop between scenes.
-- **Arc:** A tactile hook opens outward into the collection, pauses to study the hand-worked detail, then brings the pieces into everyday life before a quiet brand resolution.
-- **Payoff:** The campaign image dissolves into the actual wordmark on an unadorned porcelain field; the final burgundy loop holds the exact position and scale that opens the film.
-- **Format:** 16:9 landscape.
+- **Promise:** The quiet luxury of a LUNOTTE bag is in the hand-worked yarn and its considered shape.
+- **Identity:** Understated editorial luxury: warm ivory and champagne taupe, the official garnet script mark, a refined serif for film copy; no added decorative graphic system.
+- **Hero:** The actual four LUNOTTE handbag designs, photographed in the existing studio and in-use campaign images. One consistent cropped reference model, never face-led.
+- **Motion:** A slow macro-to-product pull, a restrained natural-light pass, and quiet photographic dissolves. No fast montage, fake 3D turn, or invented product imagery.
+- **Arc:** Study one burgundy bag, see it carried, move into its stitches, then give four distinct silhouettes a brief editorial portrait before the brand resolves.
+- **Payoff:** The final scene drops the photography and settles into warm ivory with the original, unaltered LUNOTTE wordmark and the approved line.
+- **Format:** 16:9 landscape, preserved from the existing video artifact.
 
-## Shot timeline (initial timing; revise scene cuts to verified music onsets)
+## Shot timeline
 
-| Shot | Initial time | Viewer focus | Main change | Handoff |
-|---|---:|---|---|---|
-| 01 | 0–4.5s | Garnet crochet held in a tight human-scale crop | Yarn ridge resolves into large editorial type; lens pulls back | A yarn loop expands into the next image's circular crop |
-| 02 | 4.5–8.5s | The collection, as real designed silhouettes | Three-panel reveal becomes one whole campaign tableau | Circular bag handle becomes a traced stitch loop |
-| 03 | 8.5–13.5s | A close study of crochet construction | Thread-path annotation traces, then camera pulls back | Traced path becomes the curved handle in the lifestyle frame |
-| 04 | 13.5–19s | A bag worn naturally, with an intimate material counterpoint | Portrait panel unfolds into a confident product composition | The campaign's blush plane folds inward to a porcelain brand field |
-| 05 | 19–24s | LUNOTTE signature and the approved campaign line | Products form an editorial still-life; logo resolves and settles | A burgundy stitched ring travels back to the opening crop |
+| Shot | Start–end | Duration | Subject | Handoff |
+|---|---:|---:|---|---|
+| 01 | 0.00–4.00s | 4.00s | Colette in burgundy on a quiet warm studio ground | The packshot's rounded handle opening enlarges to become the lifestyle photograph's soft reveal |
+| 02 | 4.00–8.00s | 4.00s | The same reference model carrying Colette, cropped torso-first | The photograph eases toward the bag's real yarn texture |
+| 03 | 8.00–12.00s | 4.00s | Actual macro of the Colette's crochet stitches | A stitch row's curve opens into a clean portrait frame for the next bag |
+| 04 | 12.00–16.00s | 4.00s | Four distinct LUNOTTE designs, one at a time | The last studio portrait softens to ivory |
+| 05 | 16.00–20.00s | 4.00s | Official wordmark, approved slogan, requested collection line | Wordmark's initial stroke and the opening bag's curved handle echo across the loop |
 
-### Shot 01 / 0.00–4.50s / 4.50s — “FEEL THE MAKING.”
-**Purpose:** Open with a tangible, unmistakably handmade detail before naming the collection.
+### Shot 01 / 0.00–4.00s / “A quieter kind of luxury.”
+**Purpose:** Set a calm luxury tone through the real bag, its shape, and its stitch texture.
 
-**Composition and artistic idea:** Full-bleed campaign photography of the burgundy Colette bag, cropped at a large scale so thick horizontal crochet ridges own the frame. A narrow strip of warm skin and white cotton at the edge confirms real in-use scale. The crop sits slightly right; giant garnet editorial letters sit left and partly tuck behind the subject. A thin cream circular stitch mark is aligned to a visible loop.
+**Composition:** Tightly framed supplied studio photograph of the burgundy Colette against its pale warm-neutral ground. The complete bag fills most of the vertical composition without clipping its handles or base; the warm photographic ground remains visible around it. No model, props, badge, or decorative overlay. One short serif line sits in the clear lower margin.
 
-**Exact content:** “FEEL” appears at 0.32s; “THE MAKING.” replaces it at 1.45s. Small line “LUNOTTE / KUWAIT” resolves at 2.55s. All copy clears by 4.05s as the fabric detail becomes the transition carrier.
+**Exact content:** “A quieter kind of luxury.” appears at 0.35s, remains clearly readable through the hold, and gently resolves during the outgoing move.
 
-**Timed choreography:** 0.00–0.30s: open already inside the crochet texture; a cream stitch circle snaps into alignment. 0.35–0.82s: “FEEL” punches on, stiff and immediate. 0.82–1.25s: a narrow light trace runs along one raised yarn ridge. 1.45–2.10s: replace with “THE MAKING.” in a hard typographic cut; the image pulls back 12% to reveal more of the bag. 2.55–3.35s: the small origin line tracks into place while the crochet circle completes one traced loop. 3.35–4.50s: the loop expands toward lens, the photo scales through it, and the type shears away together.
+**Timed choreography:** 0.00–0.45s: reveal the complete bag immediately, then let the framing settle. 0.35–0.90s: the line resolves softly below the bag. 0.65–2.55s: a very slow lens pull reveals the original silhouette without changing its proportions; a broad, low-contrast light pass travels once across the photograph, never recoloring or reshaping the bag. 2.55–3.35s: the camera settles with every edge of the bag visible. 3.35–4.00s: a soft circular photographic aperture centers on the bag handle as the next image appears beneath.
 
-**Transition contract:** A visible circular opening in the crochet enlarges from its exact photographed position into the circular mask of Shot 02. The incoming still is already visible inside the aperture before the outgoing field clears.
+**Transition contract:** Soft aperture plus an overlapping image dissolve; the incoming image is the same model and the same Colette in burgundy. No white or empty frame.
 
-**Assets and technique:** Existing `campaign-main.jpg` burgundy Colette model photograph; locally copied official LUNOTTE script wordmark for closing scene. CSS crop plane, circular stroke trace, masked typography, scale-through.
+**Assets and technique:** Supplied `structured-burgundy.png`, locally copied without altering the bag; crop only empty outer background into `public/images/colette-packshot-crop.png` for a product-first plate. Preserve the original bag pixels, colour, stitches, and handle.
 
-**Sound intent:** Instrumental cinematic-minimal piano with intimate felt low notes and soft plucked-string pulse, approximately 82 BPM. Aim a restrained accent at 0.00 and lift at the first scene cut (initially 4.50s); alignment unverified until the generated bed is measured. No voiceover or SFX requested.
+**Sound intent:** Existing instrumental bed, retained and quietly mixed. No VO or added effects.
 
-### Shot 02 / 4.50–8.50s / 4.00s — “FORM, IN MANY MOODS.”
-**Purpose:** Show range without losing the specificity of the actual product silhouettes.
+### Shot 02 / 4.00–8.00s / “Made to be carried.”
+**Purpose:** Show the bag as a wearable object while keeping the same model secondary to the product.
 
-**Composition and artistic idea:** A graphic three-aperture triptych of the actual five-bag campaign tableau, with color fields of blush, cream, and soft slate blue. Instead of card UI, each vertical slit opens onto a different real bag from the campaign image. The image planes align into the full tableau, whose bags fill the middle two-thirds of the canvas.
+**Composition:** Existing Colette-in-use campaign photograph, composed around the model's shoulders-to-hips torso with the whole burgundy handbag centered, unobstructed, sharp, and visually dominant. Natural studio skin and garment tones remain as photographed. Copy sits over the calm ivory T-shirt area above the bag.
 
-**Exact content:** “FORM” at 4.78s; “IN MANY MOODS.” at 5.30s. A small “BAGS / COLOUR / TEXTURE” line appears at 6.65s. Text leaves by 8.10s.
+**Exact content:** “Made to be carried.” begins its reveal at 4.38s, remains clear through the main hold, and resolves as the macro shot approaches.
 
-**Timed choreography:** 0.00–0.45s: the circular aperture from Shot 01 splits into three tall image windows. 0.38–1.05s: each window independently reveals one bag with a short scale settle, offset by 0.18s. 0.70–1.35s: “FORM” clips on along the left edge, then “IN MANY MOODS.” replaces it with a tighter tracking snap. 1.55–2.25s: side windows widen; the center image plane slides a few pixels to align the full campaign photograph, not separate fabricated products. 2.35–3.15s: “BAGS / COLOUR / TEXTURE” traces across the bottom, one word at a time. 3.15–4.00s: the composition pushes into a curved handle loop, while the words fold down into the loop's arc.
+**Timed choreography:** 4.00–4.40s: the photo is revealed through Shot 01's handle aperture and settles in place. 4.40–5.10s: the copy appears with a subtle opacity reveal, not a sliding title card. 5.10–7.15s: the image makes a restrained continuous push toward the bag; both handles, hand, and bag body remain inside frame. 7.15–8.00s: focus moves visually toward the actual yarn surface as a short cross-dissolve begins.
 
-**Transition contract:** One dark handle loop remains centered and the same approximate diameter at the cut; Shot 03 begins as the real crochet detail inside that loop.
+**Transition contract:** A shallow photographic push, then a clean cross-dissolve from the photographed Colette surface into the real close-stitch photograph. Keep the same garnet yarn tone across the boundary.
 
-**Assets and technique:** Existing campaign tableau, cropped into a product-only plate at `public/images/collection-stage.png`; crop windows, triptych reveal, restrained parallax, vector tracing.
+**Assets and technique:** Supplied `galleries/structured/burgundy/campaign-main.jpg`; original in-use photograph, cropped only to fit the 16:9 shot.
 
-**Sound intent:** Continue the same instrumental bed; the cut and three-window reveals should fall on measured accents if available. No VO/SFX.
+**Sound intent:** Existing soft instrumental continues unchanged; no beat claim. No VO or added effects.
 
-### Shot 03 / 8.50–13.50s / 5.00s — “THE BEAUTY IS IN THE WEAVE.”
-**Purpose:** Make “detail” concrete through the actual tactile stitch rather than generic craft graphics.
+### Shot 03 / 8.00–12.00s / “Every detail matters.”
+**Purpose:** Let the actual stitches and their construction carry the emotional close-up.
 
-**Composition and artistic idea:** Macro photograph fills the field: the crochet's thick yarn loops create a topographic landscape. A luminous burgundy thread-line follows one real row of stitches; it is an annotation, not a fake knitted surface. An elegant serif phrase sits in a narrow cream strip at the bottom, while a single numbered stitch marker appears briefly at the traced loop.
+**Composition:** Full-bleed supplied stitch-detail photograph, enlarged enough for yarn loops to fill the short edge while preserving their actual shape and texture. The copy sits in a single restrained serif line in a dark, clear edge zone, never over the most important stitch area.
 
-**Exact content:** “THE BEAUTY” at 8.76s; “IS IN THE WEAVE.” at 9.25s. “A closer look.” at 11.10s. No unverified materials, maker claims, or measurements.
+**Exact content:** “Every detail matters.” appears at 8.36s, remains clear through the main hold, and resolves as the collection portrait begins.
 
-**Timed choreography:** 0.00–0.60s: macro plane sharpens from the centered handle-loop mask, cropped to show actual yarn structure. 0.50–1.10s: “THE BEAUTY” reveals along a masking edge; 1.15–1.75s: “IS IN THE WEAVE.” replaces it. 1.85–2.75s: a fine garnet tracing line follows the path of two visible crochet loops; a small marker lands on the second stitch at 2.35s and fades. 2.80–3.65s: the camera pulls back, making the stitch pattern legible as part of the bag's construction; “A closer look.” arrives in a porcelain text band. 3.65–5.00s: the tracing line arcs upward into the silhouette of a bag handle and sweeps into the next portrait crop.
+**Timed choreography:** 8.00–8.50s: macro photograph resolves from the preceding product surface with a short dissolve. 8.50–10.50s: one slow camera drift follows an existing row of stitches; no drawn stitch, fake thread, markers, or fabricated detail. 8.38–11.35s: the line remains stable and readable. 10.50–11.40s: the crop gently widens; one real rounded contour in the photograph motivates the next image's reveal.
 
-**Transition contract:** The traced curved yarn line is matched to the handle of the bag in Shot 04; the background changes from textured macro to an in-use photograph while that line stays continuous.
+**Transition contract:** Slow dissolve from the real macro to the next shot's first studio image, using a matched curve in the bag silhouette; no decorative ring remains on screen.
 
-**Assets and technique:** Existing close stitch photograph at `public/images/crochet-macro.jpg`; SVG stitch-path annotation, controlled focus/scale pullback, bottom caption band.
+**Assets and technique:** A tight crop from the supplied original `structured-burgundy.png` packshot, saved as `public/images/colette-stitches.png`. Camera motion is limited to transform/scale and opacity; no generated visual treatment over the yarn.
 
-**Sound intent:** A gentle felt-piano lift on the macro reveal, with a small rhythmic rise under the tracing. No added sound effects.
+**Sound intent:** Existing quiet instrumental continues; no VO or added effects.
 
-### Shot 04 / 13.50–19.00s / 5.50s — “MADE TO BE CARRIED.”
-**Purpose:** Place the work back into daily life, with the bag still prominent and true to the provided photograph.
+### Shot 04 / 12.00–16.00s / the collection
+**Purpose:** Give each of the four actual designs one clean, distinguishable fashion portrait.
 
-**Composition and artistic idea:** Model-led image panel starts as a tight, tall crop of the original product-in-use shot. It unfolds into a wide off-center frame. The burgundy bag is the visual anchor at lower-center, with generous pale background on the left for copy. A narrow blanket detail insert appears as a contrasting home-textile note, not as a product specification.
+**Composition:** Four full-frame, torso-cropped campaign photographs in this order: Colette / structured burgundy (an alternate pose, not Shot 02's frame); Daisy / granny-square burgundy; The Bloom / drawstring burgundy; The Beach Bag / tote burgundy. The same reference model, neutral white top and denim, and warm studio treatment recur. Each photo keeps its bag fully visible and prominent; no labels, price, blanket, props, or additional graphic copy.
 
-**Exact content:** “MADE TO BE” at 13.82s; “CARRIED.” at 14.38s. “Everyday, considered.” at 15.70s. At 17.30s “A piece to keep close.” enters for the closing beat.
+**Exact content:** None. Product photography only.
 
-**Timed choreography:** 0.00–0.55s: carry the traced curve from Shot 03 directly into the photographed handle; the portrait crop is already visible behind it. 0.50–1.05s: crop unfolds laterally into the wider supplied lifestyle photograph as “MADE TO BE” reveals. 1.10–1.65s: “CARRIED.” arrives in a larger line; the bag rises slightly within its photographic crop by a slow lens push. 1.85–2.60s: “Everyday, considered.” types on in small tracking. At 2.75s the composition makes a graphic match insert: the blanket photo appears in a small horizontal strip that travels across the bottom and exits before competing with the hero bag. 3.80–4.55s: “A piece to keep close.” replaces the first small line. 4.55–5.50s: the blush field folds inward around the bag silhouette and resolves to a blank porcelain panel for the logo.
+**Timed choreography:** 12.00–12.26s: first portrait resolves from the macro shot. 12.26–13.00s: hold Colette with a restrained lens move. 13.00–13.26s: soft dissolve to Daisy; hold through 14.00s. 14.00–14.26s: dissolve to The Bloom; hold through 15.00s. 15.00–15.26s: dissolve to The Beach Bag; hold through 16.00s, when the final photograph cross-dissolves into the ivory brand close.
 
-**Transition contract:** The blush panel folds like a soft paper sleeve around the photograph; one diagonal panel edge crosses frame and becomes the porcelain reveal in Shot 05. The actual wordmark appears only on its light, high-contrast field.
+**Transition contract:** Each clean dissolve carries only the photographic tone and centered bag; no product repeats. The final warm field continues directly into the ivory end card.
 
-**Assets and technique:** Existing burgundy Colette model photo and cream blanket reference; masked image unfold, subtle camera push, narrow image insert, split-fold transition.
+**Assets and technique:** Four distinct existing campaign photographs from the supplied product galleries: `colette-detail-lifestyle.jpg`, `daisy-lifestyle.jpg`, `bloom-lifestyle.jpg`, and `beachbag-lifestyle.jpg`. They show the same cropped reference model; no generated or recolored product images.
 
-**Sound intent:** Warmest harmonic lift of the score, then a light cadence as the cream field opens. No VO/SFX.
+**Sound intent:** The existing quiet instrumental continues without a new accent or added sound effect.
 
-### Shot 05 / 19.00–24.00s / 5.00s — “WHERE EVERY DETAIL MATTERS.”
-**Purpose:** Resolve the film in LUNOTTE's exact mark and approved campaign line.
+### Shot 05 / 16.00–20.00s / brand close
+**Purpose:** End with the brand's own mark, approved campaign line, and the requested invitation.
 
-**Composition and artistic idea:** Different from every feature scene: quiet editorial tabletop. Porcelain field, a low blush plinth, three real bag silhouettes from the supplied campaign tableau. The exact wordmark is centered high, not redrawn or recolored. The campaign line sits below as measured typesetting. A single burgundy yarn-ring motif echoes the opening, small enough to be a signature rather than decoration.
+**Composition:** Minimal solid warm-ivory field. Original LUNOTTE cursive wordmark centered with generous clear space. The slogan and collection line form a simple centered typographic stack below it, in the brand's burgundy and champagne-taupe range. No product photograph or button treatment.
 
-**Exact content:** Wordmark begins resolving at 19.30s and is fully visible by 20.05s. “Where Every Detail Matters.” appears at 20.45s. “LUNOTTE · KUWAIT” appears at 21.55s. Hold all content through 23.55s; at 23.55s the burgundy loop begins to enlarge and the wordmark fades, handing back to the film's exact opening macro crop at the 24.00s loop boundary.
+**Exact content:** Official wordmark begins revealing at 16.20s and is fully legible at 16.85s. “Where Every Detail Matters.” appears at 17.15s. “Discover the Collection” appears at 18.20s and holds with the slogan until the loop closes at 20.00s.
 
-**Timed choreography:** 0.00–0.45s: the folded porcelain panel opens to the final still life; a thin ring continues across the transition. 0.25–0.95s: products settle into an asymmetrical family grouping from photographic planes, with slight depth offsets. 0.50–1.20s: the official script logo reveals with a short mask from its original stroke direction. 1.45–2.10s: the campaign line appears centered below with restrained tracking. 2.55–3.20s: “LUNOTTE · KUWAIT” appears in small caps; plinth shadows settle. 3.20–4.55s: final legible lockup, static product arrangement with only a quiet light drift. 4.55–5.00s: burgundy loop expands toward lens; its crop and center point match the opening.
+**Timed choreography:** 16.00–16.25s: the ivory field completes its reveal, with no blank transition tail. 16.20–16.85s: the exact supplied script wordmark resolves by a delicate opacity reveal; its path and garnet colour remain untouched. 17.15–17.70s: the approved slogan appears beneath it. 18.20–18.75s: “Discover the Collection” resolves as plain editorial copy, not a button or interactive control. 18.75–20.00s: the complete end card holds while the player completes its 20-second runtime.
 
-**Transition contract:** The outgoing burgundy ring is centered at the same point and expands into the opening's stitch loop; at the hard loop boundary the first frame is the same garnet yarn macro.
+**Transition contract:** On playback loop, the player returns from the final readable card to Shot 01's actual burgundy bag with its normal soft scene transition. The final card is distinct from the photographed scenes.
 
-**Assets and technique:** Exact supplied script wordmark SVG; existing campaign tableau; porcelain ground, real photo planes, low plinth geometry, hand-traced ring, masked logo reveal.
+**Assets and technique:** Existing exact `lunotte-script-wordmark.svg`; CSS transform/opacity only; editorial serif text.
 
-**Sound intent:** Warm cadence and a resolved final chord with a short tail that returns naturally to the opening. Cut boundary at 24.00s. No VO/SFX.
+**Sound intent:** Existing instrumental is retained, low in the mix, trimmed to 20 seconds with a gentle ending fade. No VO or added effects.
 
 ## Audio spec
-- Runtime: 24 seconds (five scenes; final cuts aligned to measured onsets without changing the runtime).
-- Music: original, locally synthesized instrumental cinematic-minimal piano-like bed: soft struck harmonics, sparse plucked motif, warm sustained chord tones; intimate, tactile, assured. The free audio-generation route was unavailable in this subagent run, so a 24-second audio file was composed locally to preserve the requested music layer. No vocals.
-- Measured RMS onsets nearest the scene cuts: 4.50s, 8.50s, 13.50s, and 19.00s. Scene cuts remain at those beats; no runtime changes.
-- Voiceover and sound effects: none requested.
+- Runtime: 20 seconds (five 4-second scenes).
+- Music: retain the existing restrained instrumental bed; trim it to 20 seconds and softly fade its final second. Playback volume reduced from the prior mix. No new vocals, sound effects, or louder music.
 - Playback file: `bg_music.mp3`.
 
 ## Brand assets
-- LUNOTTE script wordmark: `src/assets/lunotte-script-wordmark.svg`, supplied storefront asset; original garnet paths retained.
-- Brand colors: wordmark garnet `#642D3D`; campaign blush, porcelain cream, midnight navy and muted blue inferred from supplied campaign photography.
-- Photography: existing LUNOTTE supplied campaign/product photographs. No generated product forms or unverified product specifications.
+- Official LUNOTTE script SVG: `src/assets/lunotte-script-wordmark.svg`; exact supplied path and colour retained.
+- Official campaign slogan: “Where Every Detail Matters.”
+- Product photographs: existing LUNOTTE images, copied from the supplied store galleries into `public/images/` for artifact-local playback. Image crops may remove empty background only; the bags are not edited, recoloured, composited, or regenerated.
+- Reference model: same supplied campaign model throughout the in-use photographs; face remains outside the crop.
+
+## Variety and integrity review
+- Five different shot functions: still product reveal, in-use portrait, real stitch macro, four distinct design portraits, and a typography-only brand close.
+- Exactly four products appear in Shot 04, once each. No blankets, unrelated objects, fake logos, or unsupplied product claims.
+- Motion remains slow and photographic; all products retain their original photographed details. The only persistent identity elements are the exact official wordmark and the approved slogan.

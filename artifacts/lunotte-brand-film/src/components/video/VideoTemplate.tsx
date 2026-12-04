@@ -14,11 +14,11 @@ import { Scene4 } from './scenes/Scene4';
 import { Scene5 } from './scenes/Scene5';
 
 export const SCENE_DURATIONS = {
-  scene1: 4500,
+  scene1: 4000,
   scene2: 4000,
-  scene3: 5000,
-  scene4: 5500,
-  scene5: 5000,
+  scene3: 4000,
+  scene4: 4000,
+  scene5: 4000,
 };
 
 const VIDEO_ASPECT_RATIO: VideoAspectRatio = '16:9';
@@ -67,7 +67,7 @@ export default function VideoTemplate({
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
-    audio.volume = 0.42;
+    audio.volume = 0.28;
     if (paused || workspacePaused) {
       audio.pause();
       return;
@@ -86,8 +86,7 @@ export default function VideoTemplate({
     <VideoPausedContext.Provider value={paused || workspacePaused}>
       <VideoCanvas
         aspectRatio={VIDEO_ASPECT_RATIO}
-        className="film-grain"
-        style={{ backgroundColor: '#f4e7e1' }}
+        style={{ backgroundColor: '#f5efe7' }}
       >
         <AnimatePresence mode="sync">
           <Scene key={currentSceneKey} />

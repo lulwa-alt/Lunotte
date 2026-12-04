@@ -30,6 +30,7 @@ export function useBoutiqueHistory(
 ) {
   const restoreRef = useRef(restorePayload);
   restoreRef.current = restorePayload;
+  const flushScrollRef = useRef<() => void>(() => undefined);
   const initial = useRef<BoutiqueEntry | null>(null);
   if (!initial.current) {
     const existing = history.state;
@@ -50,17 +51,24 @@ export function useBoutiqueHistory(
   const replaceEntry = useCallback((payload?: EntryPayload) => {
     const active = history.state;
     if (!isEntry(active)) return;
-    const next = { ...active, view: currentView.current, scrollY: window.scrollY, payload };
+    const scrollY = window.scrollY;
+    const samePayload = JSON.stringify(active.payload ?? null) === JSON.stringify(payload ?? null);
+    if (active.view === currentView.current && active.scrollY === scrollY && samePayload) return;
+    const next = { ...active, view: currentView.current, scrollY, payload };
     history.replaceState(next, "", withPage(next.view));
   }, []);
 
   const navigate = useCallback((nextView: string) => {
-    if (!isValidView(nextView)) return;
+    if (!isValidView(nextView) || nextView === currentView.current) return;
+    flushScrollRef.current();
     const active = history.state;
     const previousIndex = isEntry(active) ? active.index : 0;
     const previousView = currentView.current;
     if (isEntry(active)) {
-      history.replaceState({ ...active, view: previousView, scrollY: window.scrollY }, "", withPage(previousView));
+      const scrollY = window.scrollY;
+      if (active.view !== previousView || active.scrollY !== scrollY) {
+        history.replaceState({ ...active, view: previousView, scrollY }, "", withPage(previousView));
+      }
     }
     const next: BoutiqueEntry = {
       __lunotteBoutique: true,
@@ -78,6 +86,7 @@ export function useBoutiqueHistory(
   const back = useCallback(() => {
     const active = history.state;
     if (isEntry(active) && active.index > 0) {
+      flushScrollRef.current();
       window.history.back();
       return;
     }
@@ -119,17 +128,56 @@ export function useBoutiqueHistory(
       setScrollTarget(0);
       setLocationVersion((version) => version + 1);
     };
+    let pendingScrollSave: number | undefined;
+    let pendingScrollIdentity: { index: number; view: string } | undefined;
+    let lastScrollSave = Number.NEGATIVE_INFINITY;
+    const writeScroll = (expected?: { index: number; view: string }) => {
+      pendingScrollSave = undefined;
+      pendingScrollIdentity = undefined;
+      const active = history.state;
+      if (!isEntry(active)) return;
+      if (expected && (active.index !== expected.index || active.view !== expected.view)) return;
+      const scrollY = window.scrollY;
+      if (active.scrollY !== scrollY) {
+        history.replaceState({ ...active, scrollY }, "");
+        lastScrollSave = performance.now();
+      }
+    };
     const saveScroll = () => {
       const active = history.state;
-      if (isEntry(active)) history.replaceState({ ...active, scrollY: window.scrollY }, "");
+      if (!isEntry(active)) return;
+      const identity = { index: active.index, view: active.view };
+      if (pendingScrollSave !== undefined) {
+        if (pendingScrollIdentity?.index === identity.index && pendingScrollIdentity.view === identity.view) return;
+        window.clearTimeout(pendingScrollSave);
+        pendingScrollSave = undefined;
+        pendingScrollIdentity = undefined;
+      }
+      if (active.scrollY === window.scrollY) return;
+      const elapsed = performance.now() - lastScrollSave;
+      if (elapsed >= 250) writeScroll(identity);
+      else {
+        pendingScrollIdentity = identity;
+        pendingScrollSave = window.setTimeout(() => writeScroll(identity), 250 - elapsed);
+      }
     };
+    const saveScrollImmediately = () => {
+      if (pendingScrollSave !== undefined) window.clearTimeout(pendingScrollSave);
+      pendingScrollSave = undefined;
+      pendingScrollIdentity = undefined;
+      const active = history.state;
+      if (isEntry(active)) writeScroll({ index: active.index, view: active.view });
+    };
+    flushScrollRef.current = saveScrollImmediately;
     window.addEventListener("popstate", onPopState);
     window.addEventListener("scroll", saveScroll, { passive: true });
-    window.addEventListener("pagehide", saveScroll);
+    window.addEventListener("pagehide", saveScrollImmediately);
     return () => {
       window.removeEventListener("popstate", onPopState);
       window.removeEventListener("scroll", saveScroll);
-      window.removeEventListener("pagehide", saveScroll);
+      window.removeEventListener("pagehide", saveScrollImmediately);
+      if (pendingScrollSave !== undefined) window.clearTimeout(pendingScrollSave);
+      flushScrollRef.current = () => undefined;
     };
   }, [isValidView]);
 

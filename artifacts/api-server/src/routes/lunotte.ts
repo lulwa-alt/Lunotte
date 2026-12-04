@@ -18,7 +18,7 @@ const limit: RequestHandler = (req, res, next) => {
   if (attempts.size > 10000) {
     res.status(429).json({ error: "The store is busy. Please try again shortly." }); return;
   }
-  const key = `${req.socket.remoteAddress}:${req.path}`;
+  const key = `${req.ip || req.socket.remoteAddress}:${req.path}`;
   const value = attempts.get(key) ?? { count: 0, until: now + 60000 };
   value.count += 1;
   attempts.set(key,value);
@@ -51,6 +51,7 @@ router.post("/lunotte/contact", limit, async (req,res): Promise<void> => {
   if (!parsed.success || !parsed.data.name.trim() || !parsed.data.message.trim()) {
     res.status(400).json({ error: "Enter your name, a valid email address and a message of at least 10 characters." }); return;
   }
+  if (parsed.data.website) { res.status(400).json({ error: "This message could not be accepted. Please try again." }); return; }
   if (!storeConfig().contactEnabled) {
     res.status(503).json({ error: "Message delivery is not configured yet. Your message has not been sent or stored locally." }); return;
   }

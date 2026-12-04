@@ -1,15 +1,17 @@
-# [Project name]
+# LUNOTTE Crochet Boutique
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A Kuwait-facing preview storefront for LUNOTTE’s handmade crochet bags and blankets, with a product catalogue, persistent shopping bag and server-validated checkout.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/api-server run dev` — run the API server (port 8080)
+- `pnpm --filter @workspace/lunotte-store run dev` — run the boutique web preview
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- Required server env: `DATABASE_URL` — Postgres connection string
+- Optional message delivery env: `RESEND_API_KEY` — set through Replit Secrets, never committed
 
 ## Stack
 
@@ -22,23 +24,38 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/lunotte-store` — customer-facing shop preview.
+- `artifacts/api-server/src/routes/lunotte.ts` and `src/lib/lunotte-store.ts` — shop API and checkout safeguards.
+- `artifacts/api-server/src/data/lunotte-catalog.json` — catalogue, gallery URLs and editable draft prices.
+- `artifacts/api-server/src/data/lunotte-settings.json` — explicit owner-controlled store, delivery, contact, COD and social settings.
+- `lib/api-spec/openapi.yaml` — API contracts; regenerate clients and validation after changing it.
+- `lib/db/src/schema/lunotte-orders.ts` — persistent COD order schema.
+- `artifacts/mockup-sandbox` — earlier design preview; keep it intact unless the user requests a change there.
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- The storefront reads catalogue and availability from the API; the API validates prices, quantities and ordering eligibility.
+- Bag prices are draft values in KWD fils until the owner approves them; blanket prices remain unset. Do not publish drafts as approved prices.
+- Checkout and COD are opt-in. Keep ordering disabled until prices, delivery terms, service areas and payment choices are explicitly configured.
+- Contact email delivery is opt-in. It requires the Resend secret, a verified sender and configured recipient; do not report a message as sent when delivery is unavailable.
+- Online card/KNET checkout requires a real supported merchant gateway. Never imitate a successful payment.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+The preview has nine crochet-bag designs and three crochet-blanket designs, product-specific colour galleries, a persistent bag, saved pieces, care information, FAQ, contact form and a responsive checkout preview. It distinguishes generated concepts and draft prices from confirmed stock and policies.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Preserve the original four bag IDs, names, product photographs and colour choices when refining the catalogue.
+- Keep the LUNOTTE visual identity and the earlier canvas/store preview; add the functional storefront without replacing that design artifact.
+- Do not invent final prices, blanket specifications, shipping/return promises or reviews.
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Catalogue/settings are loaded from JSON when the API process starts. Restart the API after editing them.
+- Store money values are integer fils (`KD 1.000` = `1000` fils); never use floating point for order totals.
+- Unconfigured contact delivery, prices, shipping, store-open and payment settings intentionally disable live customer actions.
+- Keep generated source images and contact sheets out of Git; `generated-artifacts/` is for temporary build/review outputs.
 
 ## Pointers
 

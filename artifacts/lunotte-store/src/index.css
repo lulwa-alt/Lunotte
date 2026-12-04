@@ -186,6 +186,8 @@
 .button-primary:disabled { opacity:.45; cursor:not-allowed; transform:none; }
 .button-outline { color:var(--wine); background:transparent; }
 .button-outline:hover { background:var(--wine); color:var(--ivory); }
+.contact-form :disabled { opacity:.58; cursor:not-allowed; }
+.honeypot { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; clip-path:inset(50%); border:0; }
 .editorial-intro { text-align:center; padding:60px 20px 36px; }
 .editorial-intro h2 { margin:14px 0 11px; color:var(--wine); font-size:clamp(30px,4vw,47px); }
 .editorial-intro p { max-width:500px; margin:0 auto; color:var(--muted-copy); font-size:13px; line-height:1.8; }

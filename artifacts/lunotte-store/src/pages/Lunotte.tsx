@@ -422,7 +422,6 @@ export default function Lunotte() {
       <button className="nav-link" type="button" onClick={() => go("contact")}>Contact</button>
     </nav>
     <div className="header-actions">
-      <button className="icon-action discover-action" type="button" onClick={() => go("discover")}>Discover</button>
       <button className="icon-action" type="button" onClick={() => go("cart")} aria-label={`Shopping bag, ${cartCount} items`} data-testid="open-shopping-bag">
         <Bag size={17} strokeWidth={1.5} /><span>Bag</span><span className="bag-bubble" aria-live="polite">{cartCount}</span>
       </button>
@@ -501,8 +500,11 @@ export default function Lunotte() {
             { title: "Crochet bags", eyebrow: "For everyday, and beyond", target: "crochet-bags", product: products.find((item) => item.category === "bags") },
             { title: "Crochet blankets", eyebrow: "Texture for slower hours", target: "crochet-blankets", product: products.find((item) => item.category === "blankets") },
           ]).map(({ title, eyebrow, target, product }) => {
-            const image = product ? productColours(product)[0]?.gallery[0] : undefined;
-            return <a className="collection-tile" key={target} href={`?page=${target}`} onClick={(event) => { event.preventDefault(); go(target); }}>
+            const firstGallery = product ? productColours(product)[0]?.gallery : undefined;
+            const image = product && product.category === "blankets"
+              ? firstGallery?.find((frame) => !frame.generated) ?? firstGallery?.[0]
+              : firstGallery?.[0];
+            return <a className={`collection-tile${product?.category === "blankets" ? " collection-tile--blankets" : ""}`} key={target} href={`?page=${target}`} onClick={(event) => { event.preventDefault(); go(target); }}>
               {image && <img src={asset(image.src)} alt={`${title} from LUNOTTE`} loading="lazy" />}
               <span className="tile-copy"><span>{eyebrow}</span><h3>{title}</h3></span>
             </a>;
@@ -641,14 +643,14 @@ export default function Lunotte() {
       <div className="page-heading"><span className="eyebrow">Contact</span><h1 className="serif">We’d love to hear from you.</h1><p>For questions about a piece or the collection, send LUNOTTE a note.</p></div>
       <div className="form-layout">
         <form className="contact-form" onSubmit={submitContact}>
-          {config?.contactEnabled ? <>
-            <label className="field-label">Your name<input name="name" minLength={2} maxLength={100} required /></label>
-            <label className="field-label">Email address<input name="email" type="email" maxLength={254} required /></label>
-            <label className="field-label">Your note<textarea name="message" minLength={10} maxLength={5000} required /></label>
-            {messageError && <p className="form-feedback" role="alert">{messageError}</p>}
-            {messageFeedback && <p className="form-feedback" role="status">{messageFeedback}</p>}
-            <button className="button-primary" type="submit" disabled={messageMutation.isPending}>{messageMutation.isPending ? "Sending…" : "Send your note"}</button>
-          </> : <div className="reason-box"><strong>Contact is not enabled yet.</strong><br />The store owner needs to configure message delivery before this form can send a note. No message is saved or sent in this state.</div>}
+          {!config?.contactEnabled && <div className="reason-box"><strong>Contact delivery is not enabled yet.</strong><br />The store owner needs a Resend API connection, a verified sender address, and the store’s recipient address. No message is saved or sent in this state.</div>}
+          <label className="field-label">Your name<input name="name" minLength={2} maxLength={100} autoComplete="name" required disabled={!config?.contactEnabled || messageMutation.isPending} /></label>
+          <label className="field-label">Email address<input name="email" type="email" maxLength={254} autoComplete="email" required disabled={!config?.contactEnabled || messageMutation.isPending} /></label>
+          <label className="field-label">Your note<textarea name="message" minLength={10} maxLength={5000} required disabled={!config?.contactEnabled || messageMutation.isPending} /></label>
+          {!config?.contactEnabled && <label className="honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" maxLength={120} /></label>}
+          {messageError && <p className="form-feedback" role="alert">{messageError}</p>}
+          {messageFeedback && <p className="form-feedback" role="status">{messageFeedback}</p>}
+          <button className="button-primary" type="submit" disabled={!config?.contactEnabled || messageMutation.isPending}>{messageMutation.isPending ? "Sending…" : "Send your note"}</button>
         </form>
         <aside className="support-aside"><h3 className="serif">A personal note</h3><p>We’re here for questions about the pieces, colours and collection. Use the form to send a message when contact delivery is enabled.</p>
           {config?.instagramUrl ? <a href={config.instagramUrl} target="_blank" rel="noopener noreferrer">Find LUNOTTE on Instagram <ArrowRight size={13} /></a> : <p className="instagram-pending">Instagram account details are not configured yet.</p>}
@@ -718,9 +720,11 @@ export default function Lunotte() {
           {checkoutReasons.length > 0 && <div className="reason-box"><strong>Checkout is in preview.</strong>{checkoutReasons.map((reason) => <div key={reason}>{reason}</div>)}</div>}
           {checkoutError && <p className="form-feedback" role="alert">{checkoutError}</p>}
           <button className="button-primary" type="submit" disabled={!checkoutAvailable || orderMutation.isPending}>
-            {orderMutation.isPending ? "Placing order…" : "Place cash-on-delivery order"}
+            {orderMutation.isPending ? "Placing order…" : config?.paymentMethods.some((method) => method.id === "cod") ? "Place cash-on-delivery order" : "Ordering is not enabled"}
           </button>
-          <p className="quote-wait">No card information is collected here. Cash-on-delivery orders remain awaiting payment.</p>
+          <p className="quote-wait">{config?.paymentMethods.some((method) => method.id === "cod")
+            ? "No card information is collected here. Confirmed cash-on-delivery orders remain awaiting payment."
+            : "No payment method is active; this button will remain unavailable until the store owner enables one."}</p>
         </form>
         <aside className="checkout-summary"><h2 className="serif">Order summary</h2>
           {cart.map((line) => {

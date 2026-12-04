@@ -38,3 +38,15 @@ The original four products, names, photographs and colour variants must remain w
 **Why:** The user explicitly requested three genuinely new designs without removing existing working features.
 
 **How to apply:** Keep generated designs clearly identified as concepts in the unpublished preview. Product Back buttons should restore the actual previous browsing page and position, with Shop All only as the no-history fallback.
+
+The official slogan is “Where Every Detail Matters.” Approved uploaded campaign assets should keep the original product and logo pixels; only an explicitly requested correction to embedded slogan text may be made.
+
+**Why:** The user supplied the slogan as an exact brand standard and directed correction of a slogan error without recreating the rest of their hero photograph.
+
+**How to apply:** For future slogan-only corrections, preserve every area outside the original slogan strip. Do not infer product availability, exact construction, delivery terms, approved prices, customer reviews, or returns promises from concept imagery.
+
+Bag prices use editable individual KWD draft values within the stated KD 20–30 guidance until the owner approves them. Blanket products stay unpriced and unavailable to order until their size, materials, and individual price are provided. Online payment and COD remain disabled until each merchant, delivery, and payment setting is explicitly configured.
+
+**Why:** The user explicitly requested draft prices be identified and not treated as final, no blanket prices be invented, and payment success never be simulated.
+
+**How to apply:** Keep sales disabled while any required approval or charge is missing; report exact configuration gaps in the preview and before launch.

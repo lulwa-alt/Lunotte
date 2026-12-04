@@ -48,6 +48,8 @@ The preview has nine crochet-bag designs and three crochet-blanket designs, prod
 
 - Preserve the original four bag IDs, names, product photographs and colour choices when refining the catalogue.
 - Keep the LUNOTTE visual identity and the earlier canvas/store preview; add the functional storefront without replacing that design artifact.
+- Use the same reference model in bag lifestyle photos, cropped torso-level, with the whole bag prominent against soft warm-neutral studio lighting. Keep the six-view product gallery order consistent and never change bag construction between colours.
+- The current approved campaign slogan is “Where Every Detail Matters.” The user-provided model photos are identity references, not product-gallery imagery.
 - Do not invent final prices, blanket specifications, shipping/return promises or reviews.
 
 ## Gotchas

@@ -43,6 +43,8 @@ for product in catalog:
             main_destination, detail_destination = public / main_relative, public / detail_relative
             shutil.copyfile(main_source, main_destination)
             shutil.copyfile(detail_source, detail_destination)
+            # Remove only the superseded generated model photo; original uploads live elsewhere.
+            (public / f'images/lunotte/galleries/{product["id"]}/{slug}/4.jpg').unlink(missing_ok=True)
             colour["gallery"] = [
                 {"src":main_relative,"generated":True,"label":"AI-generated model-led main photograph"},
                 originals[0],
@@ -67,4 +69,6 @@ for batch in range(2):
         canvas.paste(tile,(x+(480-tile.width)//2,y+27))
         draw.text((x+10,y+7),name,fill="#642d3d")
     canvas.save(f"/tmp/lunotte-gallery-review-{batch+1}.jpg",quality=90)
-print(f"Prepared five or more views for {count} colour variants across {len(catalog)} products.")
+bag_colours = sum(len(product["colours"]) for product in catalog if product["category"] == "bags")
+blanket_colours = sum(len(product["colours"]) for product in catalog if product["category"] == "blankets")
+print(f"Prepared six-photo campaign galleries for {bag_colours} bag colours and kept {blanket_colours} blanket colour galleries.")

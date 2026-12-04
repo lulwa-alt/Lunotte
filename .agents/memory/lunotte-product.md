@@ -15,17 +15,17 @@ The user's official product names are Colette (structured handle bag), Daisy (gr
 
 **How to apply:** Keep colour variants within each product. Use the supplied photos as primary photography. Never fake colours with CSS filters; generated colours must be marked as visual previews. Do not invent prices. The user requested the initial design preview before publication and explicitly said not to publish.
 
-Refine the existing boutique rather than rebuilding it. Preserve the typography and beige/burgundy identity. The homepage should be a minimal fashion-brand landing page with one full-width hero, “Handmade, Made Yours.”, a short introduction, and SHOP NOW leading directly to Shop All; product grids and carousels belong off the homepage.
+Refine the existing boutique rather than rebuilding it. Preserve the typography and beige/burgundy identity. The approved campaign slogan is “Where Every Detail Matters.”
 
-**Why:** The user explicitly distinguished a luxury landing page from a product catalogue.
+**Why:** The user supplied an updated campaign image and exact slogan, superseding the earlier homepage copy.
 
-**How to apply:** Keep shopping on separate collection pages. Each selected colour must have its own gallery with no images of other colours. Generate missing colour imagery using original product photos as strict references, preserving construction and changing only yarn colour; retain honest generated-preview labels.
+**How to apply:** Correct only the slogan strip on the approved hero image; keep the original bag and logo pixels unchanged.
 
-For the homepage campaign photograph, preserve the user's uploaded image unchanged, including its embedded lettering. Do not generate a replacement, recolour it, distort it, or crop excessively; fit the layout to its proportions.
+All bag lifestyle photography uses the same reference model and a consistent warm-neutral campaign treatment. Use cropped torso-level compositions, with the complete bag prominent and the model secondary. The user's model photographs are identity references only, not final full-body gallery images.
 
-**Why:** The user explicitly requested the supplied photograph as the hero with its original quality and appearance.
+**Why:** The user specified one consistent model, neutral clothing, lighting and backgrounds, no standard full-body layouts, and bag-first product framing.
 
-**How to apply:** Keep the site header wordmark as LUNOTTE even though the uploaded image itself contains “Lunott” lettering. Do not silently retouch that lettering.
+**How to apply:** For each bag colour, order gallery images as model-led main image, front, side, back, crochet detail, and a second cropped lifestyle view. Preserve exact bag shape, yarn colour, stitch, handles and straps, and label generated images honestly.
 
 The requested wordmark is elegant connected cursive handwriting, with a crochet-inspired yarn knot or loop integrated into the letter O itself, not beside it. Use it consistently in navigation and footer.
 

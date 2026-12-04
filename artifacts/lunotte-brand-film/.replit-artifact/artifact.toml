@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "16:9"
+previewPath = "/lunotte-brand-film/"
+title = "LUNOTTE Animated Film"
+description = "A short animated film introducing the LUNOTTE handmade crochet-bag and blanket boutique, using the existing project identity and product imagery."
+version = "1.0.0"
+id = "artifacts/lunotte-brand-film"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/lunotte-brand-film/" ]
+localPort = 25072
+
+[services.development]
+run = "pnpm --filter @workspace/lunotte-brand-film run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/lunotte-brand-film", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/lunotte-brand-film/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25072"
+BASE_PATH = "/lunotte-brand-film/"

@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "9:16"
+previewPath = "/lunotte-vertical-ad/"
+title = "LUNOTTE Vertical Fashion Ad"
+description = "A 15-second vertical 9:16 luxury fashion advertisement for LUNOTTE crochet handbags."
+version = "1.0.0"
+id = "artifacts/lunotte-vertical-ad"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/lunotte-vertical-ad/" ]
+localPort = 19115
+
+[services.development]
+run = "pnpm --filter @workspace/lunotte-vertical-ad run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/lunotte-vertical-ad", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/lunotte-vertical-ad/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19115"
+BASE_PATH = "/lunotte-vertical-ad/"

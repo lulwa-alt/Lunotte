@@ -1,12 +1,14 @@
 """Split explicitly generated four-view sheets into honest colour-scoped galleries."""
 import json
 from pathlib import Path
+import shutil
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 catalog_path = ROOT / "artifacts/api-server/src/data/lunotte-catalog.json"
 public = ROOT / "artifacts/lunotte-store/public"
 sheets = ROOT / "generated-artifacts/lunotte-contact-sheets"
+campaigns = ROOT / "generated-artifacts/lunotte-photography/generated"
 catalog = json.loads(catalog_path.read_text())
 count = 0
 review = []
@@ -29,10 +31,27 @@ for product in catalog:
             dest.parent.mkdir(parents=True, exist_ok=True)
             sheet.crop(box).save(dest, quality=94)
             additions.append({"src":relative,"generated":True,"label":f"AI-generated {label.lower()}"})
-        # Start with a consistently-lit complete-product view in the collection grid.
-        # Retain every original uploaded photograph, untouched, immediately after it.
+        # Bag colorways with an approved campaign set use the six-shot product order.
+        main_source = campaigns / product["id"] / f"{slug}-main.jpg"
+        detail_source = campaigns / product["id"] / f"{slug}-detail.jpg"
         originals = [g for g in colour["gallery"] if "/galleries/" not in g["src"]]
-        colour["gallery"] = [additions[0], *originals, *additions[1:]]
+        if product["category"] == "bags" and main_source.is_file() and detail_source.is_file():
+            if not originals:
+                raise RuntimeError(f"Missing product-facing photo: {product['id']} {colour['name']}")
+            main_relative = f'images/lunotte/galleries/{product["id"]}/{slug}/campaign-main.jpg'
+            detail_relative = f'images/lunotte/galleries/{product["id"]}/{slug}/campaign-detail.jpg'
+            main_destination, detail_destination = public / main_relative, public / detail_relative
+            shutil.copyfile(main_source, main_destination)
+            shutil.copyfile(detail_source, detail_destination)
+            colour["gallery"] = [
+                {"src":main_relative,"generated":True,"label":"AI-generated model-led main photograph"},
+                originals[0],
+                *additions[:3],
+                {"src":detail_relative,"generated":True,"label":"AI-generated model-led lifestyle detail"},
+            ]
+        else:
+            # Keep the prior preview behaviour until a full bag photo set exists.
+            colour["gallery"] = [additions[0], *originals, *additions[1:]]
         count += 1
     first = product["colours"][0]
     review.append((f'{product["name"]} · {first["name"]}', sheets / f'{product["id"]}-{first["name"].lower().replace(" ","-")}.jpg'))

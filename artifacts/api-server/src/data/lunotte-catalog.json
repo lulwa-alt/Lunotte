@@ -10,14 +10,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/structured/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/structured-chocolate.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/chocolate/2.jpg",
@@ -30,9 +35,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/structured/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -41,9 +46,9 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/structured/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/structured-burgundy.png",
@@ -51,9 +56,9 @@
             "label": "Original product photograph"
           },
           {
-            "src": "images/lunotte/lifestyle-burgundy.jpeg",
-            "generated": false,
-            "label": "Original product photograph"
+            "src": "images/lunotte/galleries/structured/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/burgundy/2.jpg",
@@ -66,9 +71,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/structured/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -77,14 +82,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/cream/1.jpg",
+            "src": "images/lunotte/galleries/structured/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/structured-cream.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/cream/2.jpg",
@@ -97,9 +107,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/cream/4.jpg",
+            "src": "images/lunotte/galleries/structured/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -108,14 +118,19 @@
         "hex": "#20283a",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/navy/1.jpg",
+            "src": "images/lunotte/galleries/structured/navy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/structured-navy.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/navy/2.jpg",
@@ -128,9 +143,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/navy/4.jpg",
+            "src": "images/lunotte/galleries/structured/navy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -139,14 +154,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/black/1.jpg",
+            "src": "images/lunotte/galleries/structured/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/structured/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/black/2.jpg",
@@ -159,9 +179,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/black/4.jpg",
+            "src": "images/lunotte/galleries/structured/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -170,14 +190,19 @@
         "hex": "#b98482",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/structured/dusty-rose/1.jpg",
+            "src": "images/lunotte/galleries/structured/dusty-rose/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/structured/dusty-rose.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/structured/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/structured/dusty-rose/2.jpg",
@@ -190,9 +215,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/structured/dusty-rose/4.jpg",
+            "src": "images/lunotte/galleries/structured/dusty-rose/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -218,14 +243,19 @@
         "hex": "#e8ddcb",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/cream/1.jpg",
+            "src": "images/lunotte/galleries/granny/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/granny-cream.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/cream/2.jpg",
@@ -238,9 +268,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/cream/4.jpg",
+            "src": "images/lunotte/galleries/granny/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -249,14 +279,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/black/1.jpg",
+            "src": "images/lunotte/galleries/granny/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/granny/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/black/2.jpg",
@@ -269,9 +304,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/black/4.jpg",
+            "src": "images/lunotte/galleries/granny/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -280,14 +315,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/granny/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/granny/chocolate.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/chocolate/2.jpg",
@@ -300,9 +340,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/granny/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -311,14 +351,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/granny/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/granny/burgundy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/burgundy/2.jpg",
@@ -331,9 +376,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/granny/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -342,14 +387,19 @@
         "hex": "#89917b",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/sage/1.jpg",
+            "src": "images/lunotte/galleries/granny/sage/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/granny/sage.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/sage/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/sage/2.jpg",
@@ -362,9 +412,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/sage/4.jpg",
+            "src": "images/lunotte/galleries/granny/sage/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -373,14 +423,19 @@
         "hex": "#8b9fac",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/granny/dusty-blue/1.jpg",
+            "src": "images/lunotte/galleries/granny/dusty-blue/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/granny/dusty-blue.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/granny/dusty-blue/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/granny/dusty-blue/2.jpg",
@@ -393,9 +448,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/granny/dusty-blue/4.jpg",
+            "src": "images/lunotte/galleries/granny/dusty-blue/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -421,14 +476,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/drawstring-burgundy.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/burgundy/2.jpg",
@@ -441,9 +501,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -452,14 +512,19 @@
         "hex": "#879daa",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/dusty-blue/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/drawstring-blue.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/dusty-blue/2.jpg",
@@ -472,9 +537,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/dusty-blue/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/dusty-blue/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -483,14 +548,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/drawstring-chocolate.png",
             "generated": false,
             "label": "Original product photograph"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/chocolate/2.jpg",
@@ -503,9 +573,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -514,14 +584,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/black/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/drawstring/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/black/2.jpg",
@@ -534,9 +609,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/black/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -545,14 +620,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/cream/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/drawstring/cream.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/cream/2.jpg",
@@ -565,9 +645,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/cream/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -576,14 +656,19 @@
         "hex": "#77785f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/drawstring/olive/1.jpg",
+            "src": "images/lunotte/galleries/drawstring/olive/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/drawstring/olive.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/drawstring/olive/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/drawstring/olive/2.jpg",
@@ -596,9 +681,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/drawstring/olive/4.jpg",
+            "src": "images/lunotte/galleries/drawstring/olive/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -624,14 +709,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/cream/1.jpg",
+            "src": "images/lunotte/galleries/tote/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/tote/cream.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/cream/2.jpg",
@@ -644,9 +734,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/cream/4.jpg",
+            "src": "images/lunotte/galleries/tote/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -655,14 +745,19 @@
         "hex": "#b98482",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/dusty-rose/1.jpg",
+            "src": "images/lunotte/galleries/tote/dusty-rose/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/tote/dusty-rose.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/dusty-rose/2.jpg",
@@ -675,9 +770,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/dusty-rose/4.jpg",
+            "src": "images/lunotte/galleries/tote/dusty-rose/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -686,14 +781,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/black/1.jpg",
+            "src": "images/lunotte/galleries/tote/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/tote/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/black/2.jpg",
@@ -706,9 +806,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/black/4.jpg",
+            "src": "images/lunotte/galleries/tote/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -717,14 +817,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/tote/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/tote/chocolate.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/chocolate/2.jpg",
@@ -737,9 +842,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/tote/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -748,14 +853,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/tote/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/tote/burgundy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/burgundy/2.jpg",
@@ -768,9 +878,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/tote/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -779,14 +889,19 @@
         "hex": "#a69ab1",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/tote/lilac/1.jpg",
+            "src": "images/lunotte/galleries/tote/lilac/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/generated/tote/lilac.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/tote/lilac/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/tote/lilac/2.jpg",
@@ -799,9 +914,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/tote/lilac/4.jpg",
+            "src": "images/lunotte/galleries/tote/lilac/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -828,14 +943,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/celeste/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/celeste/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/celeste/burgundy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/celeste/burgundy/2.jpg",
@@ -848,9 +968,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/celeste/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/celeste/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -859,14 +979,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/celeste/black/1.jpg",
+            "src": "images/lunotte/galleries/celeste/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/celeste/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/celeste/black/2.jpg",
@@ -879,9 +1004,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/celeste/black/4.jpg",
+            "src": "images/lunotte/galleries/celeste/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -890,14 +1015,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/celeste/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/celeste/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/celeste/chocolate.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/celeste/chocolate/2.jpg",
@@ -910,9 +1040,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/celeste/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/celeste/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -921,14 +1051,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/celeste/cream/1.jpg",
+            "src": "images/lunotte/galleries/celeste/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/celeste/cream.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/celeste/cream/2.jpg",
@@ -941,9 +1076,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/celeste/cream/4.jpg",
+            "src": "images/lunotte/galleries/celeste/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -952,14 +1087,19 @@
         "hex": "#89917b",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/celeste/sage/1.jpg",
+            "src": "images/lunotte/galleries/celeste/sage/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/celeste/sage.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/celeste/sage/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/celeste/sage/2.jpg",
@@ -972,9 +1112,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/celeste/sage/4.jpg",
+            "src": "images/lunotte/galleries/celeste/sage/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -1000,14 +1140,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/bijou/cream/1.jpg",
+            "src": "images/lunotte/galleries/bijou/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/bijou/cream.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/bijou/cream/2.jpg",
@@ -1020,9 +1165,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/bijou/cream/4.jpg",
+            "src": "images/lunotte/galleries/bijou/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1031,14 +1176,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/bijou/black/1.jpg",
+            "src": "images/lunotte/galleries/bijou/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/bijou/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/bijou/black/2.jpg",
@@ -1051,9 +1201,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/bijou/black/4.jpg",
+            "src": "images/lunotte/galleries/bijou/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1062,14 +1212,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/bijou/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/bijou/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/bijou/chocolate.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/bijou/chocolate/2.jpg",
@@ -1082,9 +1237,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/bijou/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/bijou/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1093,14 +1248,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/bijou/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/bijou/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/bijou/burgundy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/bijou/burgundy/2.jpg",
@@ -1113,9 +1273,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/bijou/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/bijou/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1124,14 +1284,19 @@
         "hex": "#b98482",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/bijou/dusty-rose/1.jpg",
+            "src": "images/lunotte/galleries/bijou/dusty-rose/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/bijou/dusty-rose.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/bijou/dusty-rose/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/bijou/dusty-rose/2.jpg",
@@ -1144,9 +1309,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/bijou/dusty-rose/4.jpg",
+            "src": "images/lunotte/galleries/bijou/dusty-rose/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -1172,14 +1337,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/margot/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/margot/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/margot/chocolate.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/margot/chocolate/2.jpg",
@@ -1192,9 +1362,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/margot/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/margot/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1203,14 +1373,19 @@
         "hex": "#252321",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/margot/black/1.jpg",
+            "src": "images/lunotte/galleries/margot/black/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/margot/black.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/black/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/margot/black/2.jpg",
@@ -1223,9 +1398,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/margot/black/4.jpg",
+            "src": "images/lunotte/galleries/margot/black/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1234,14 +1409,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/margot/cream/1.jpg",
+            "src": "images/lunotte/galleries/margot/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/margot/cream.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/margot/cream/2.jpg",
@@ -1254,9 +1434,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/margot/cream/4.jpg",
+            "src": "images/lunotte/galleries/margot/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1265,14 +1445,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/margot/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/margot/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/margot/burgundy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/margot/burgundy/2.jpg",
@@ -1285,9 +1470,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/margot/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/margot/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1296,14 +1481,19 @@
         "hex": "#20283a",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/margot/navy/1.jpg",
+            "src": "images/lunotte/galleries/margot/navy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/new-designs/margot/navy.jpg",
             "generated": true,
             "label": "AI-generated colour preview"
+          },
+          {
+            "src": "images/lunotte/galleries/margot/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/margot/navy/2.jpg",
@@ -1316,9 +1506,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/margot/navy/4.jpg",
+            "src": "images/lunotte/galleries/margot/navy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -1348,14 +1538,19 @@
         "hex": "#642d3d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/solene/burgundy/1.jpg",
+            "src": "images/lunotte/galleries/solene/burgundy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/solene/burgundy.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/burgundy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/solene/burgundy/2.jpg",
@@ -1368,9 +1563,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/solene/burgundy/4.jpg",
+            "src": "images/lunotte/galleries/solene/burgundy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1379,14 +1574,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/solene/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/solene/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/solene/chocolate.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/solene/chocolate/2.jpg",
@@ -1399,9 +1599,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/solene/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/solene/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1410,14 +1610,19 @@
         "hex": "#efe5d5",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/solene/cream/1.jpg",
+            "src": "images/lunotte/galleries/solene/cream/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/solene/cream.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/solene/cream/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/solene/cream/2.jpg",
@@ -1430,9 +1635,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/solene/cream/4.jpg",
+            "src": "images/lunotte/galleries/solene/cream/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }
@@ -1458,14 +1663,19 @@
         "hex": "#b9a38d",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/aveline/taupe/1.jpg",
+            "src": "images/lunotte/galleries/aveline/taupe/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/aveline/taupe.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/taupe/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/aveline/taupe/2.jpg",
@@ -1478,9 +1688,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/aveline/taupe/4.jpg",
+            "src": "images/lunotte/galleries/aveline/taupe/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1489,14 +1699,19 @@
         "hex": "#20283a",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/aveline/navy/1.jpg",
+            "src": "images/lunotte/galleries/aveline/navy/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/aveline/navy.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/navy/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/aveline/navy/2.jpg",
@@ -1509,9 +1724,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/aveline/navy/4.jpg",
+            "src": "images/lunotte/galleries/aveline/navy/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       },
@@ -1520,14 +1735,19 @@
         "hex": "#50352f",
         "gallery": [
           {
-            "src": "images/lunotte/galleries/aveline/chocolate/1.jpg",
+            "src": "images/lunotte/galleries/aveline/chocolate/campaign-main.jpg",
             "generated": true,
-            "label": "AI-generated side view"
+            "label": "AI-generated model-led main photograph"
           },
           {
             "src": "images/lunotte/refinement/aveline/chocolate.jpg",
             "generated": true,
             "label": "AI-generated front view"
+          },
+          {
+            "src": "images/lunotte/galleries/aveline/chocolate/1.jpg",
+            "generated": true,
+            "label": "AI-generated side view"
           },
           {
             "src": "images/lunotte/galleries/aveline/chocolate/2.jpg",
@@ -1540,9 +1760,9 @@
             "label": "AI-generated stitch detail"
           },
           {
-            "src": "images/lunotte/galleries/aveline/chocolate/4.jpg",
+            "src": "images/lunotte/galleries/aveline/chocolate/campaign-detail.jpg",
             "generated": true,
-            "label": "AI-generated model lifestyle"
+            "label": "AI-generated model-led lifestyle detail"
           }
         ]
       }

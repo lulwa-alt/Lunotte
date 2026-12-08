@@ -7,9 +7,16 @@ import {
   QuoteLunotteCartResponse, SendLunotteMessageBody, SendLunotteMessageResponse,
   PlaceLunotteOrderBody, PlaceLunotteOrderResponse,
 } from "@workspace/api-zod";
-import { catalog, storeConfig, quoteCart, settings, StoreValidationError } from "../lib/lunotte-store";
+import { getSupabaseCatalog } from "../lib/supabase-catalog";
+import { isContactEnabled, storeConfig, quoteCart, settings, StoreValidationError } from "../lib/lunotte-store";
 
 const router: IRouter = Router();
+const safeErrorCode = (error: unknown): string => {
+  if (typeof error !== "object" || error === null || !("code" in error)) return "unknown";
+  const code = (error as { code?: unknown }).code;
+  return typeof code === "string" ? code : "unknown";
+};
+
 // Bounded, short-lived abuse protection; personal input is never used as a log key.
 const attempts = new Map<string, { count: number; until: number }>();
 const limit: RequestHandler = (req, res, next) => {
@@ -28,21 +35,37 @@ const limit: RequestHandler = (req, res, next) => {
   next();
 };
 
-router.get("/lunotte/catalog", (_req,res) => {
+router.get("/lunotte/catalog", async (req,res): Promise<void> => {
   res.setHeader("Cache-Control", "no-store");
-  res.json(GetLunotteCatalogResponse.parse(catalog));
+  try {
+    const catalog = await getSupabaseCatalog();
+    res.json(GetLunotteCatalogResponse.parse(catalog));
+  } catch (error) {
+    req.log.error({ code: safeErrorCode(error) }, "LUNOTTE product catalog could not be loaded");
+    res.status(503).json({ error: "The product catalog is temporarily unavailable. Please try again." });
+  }
 });
-router.get("/lunotte/config", (_req,res) => {
+router.get("/lunotte/config", async (req,res): Promise<void> => {
   res.setHeader("Cache-Control", "no-store");
-  res.json(GetLunotteConfigResponse.parse(storeConfig()));
+  try {
+    const catalog = await getSupabaseCatalog();
+    res.json(GetLunotteConfigResponse.parse(storeConfig(catalog)));
+  } catch (error) {
+    req.log.error({ code: safeErrorCode(error) }, "LUNOTTE store configuration could not be loaded");
+    res.status(503).json({ error: "The store configuration is temporarily unavailable. Please try again." });
+  }
 });
-router.post("/lunotte/quote", (req,res) => {
+router.post("/lunotte/quote", async (req,res): Promise<void> => {
   const parsed = QuoteLunotteCartBody.safeParse(req.body);
   if (!parsed.success) { res.status(400).json({ error: "Please review your bag and quantities." }); return; }
-  try { res.json(QuoteLunotteCartResponse.parse(quoteCart(parsed.data.lines))); }
+  try {
+    const catalog = await getSupabaseCatalog();
+    res.json(QuoteLunotteCartResponse.parse(quoteCart(parsed.data.lines, catalog)));
+  }
   catch(error) {
     if (error instanceof StoreValidationError) { res.status(400).json({ error: error.message }); return; }
-    throw error;
+    req.log.error({ code: safeErrorCode(error) }, "LUNOTTE cart quote could not load the product catalog");
+    res.status(503).json({ error: "The product catalog is temporarily unavailable. Please try again." });
   }
 });
 
@@ -52,7 +75,7 @@ router.post("/lunotte/contact", limit, async (req,res): Promise<void> => {
     res.status(400).json({ error: "Enter your name, a valid email address and a message of at least 10 characters." }); return;
   }
   if (parsed.data.website) { res.status(400).json({ error: "This message could not be accepted. Please try again." }); return; }
-  if (!storeConfig().contactEnabled) {
+  if (!isContactEnabled()) {
     res.status(503).json({ error: "Message delivery is not configured yet. Your message has not been sent or stored locally." }); return;
   }
   const abort = new AbortController();
@@ -101,7 +124,14 @@ router.post("/lunotte/orders", limit, async (req,res): Promise<void> => {
       if (previous.requestHash !== requestHash) { res.status(409).json({ error: "This checkout reference was already used for different details. Please review checkout again." }); return; }
       res.status(201).json(receipt(previous)); return;
     }
-    const quote = quoteCart(input.lines);
+    let catalog: Awaited<ReturnType<typeof getSupabaseCatalog>>;
+    try {
+      catalog = await getSupabaseCatalog();
+    } catch (error) {
+      req.log.error({ code: safeErrorCode(error) }, "LUNOTTE order could not load the product catalog");
+      res.status(503).json({ error: "The product catalog is temporarily unavailable. Your bag has been kept; please retry." }); return;
+    }
+    const quote = quoteCart(input.lines, catalog);
     if (!quote.checkoutEnabled || quote.totalFils === null || quote.deliveryFeeFils === null) {
       res.status(503).json({ error: quote.reasons.join(" ") || "Ordering is not yet enabled." }); return;
     }

@@ -1,19 +1,23 @@
 import { GetLunotteCatalogResponse, type LunotteCartLine } from "@workspace/api-zod";
-import sourceCatalog from "../data/lunotte-catalog.json";
 import settings from "../data/lunotte-settings.json";
 
-export const catalog = GetLunotteCatalogResponse.parse(sourceCatalog);
+type Catalog = ReturnType<typeof GetLunotteCatalogResponse.parse>;
+
 export { settings };
 export class StoreValidationError extends Error {}
 
-export function storeConfig() {
+export function isContactEnabled() {
+  return Boolean(process.env.RESEND_API_KEY && settings.contactTo && settings.contactFrom);
+}
+
+export function storeConfig(catalog: Catalog) {
   const missingConfiguration: string[] = [];
   const pricesAreDraft = !settings.pricesApproved || catalog.some(p => p.priceFils !== null && p.draftPrice);
   if (pricesAreDraft) missingConfiguration.push("Review and approve the editable draft bag prices.");
   if (!settings.storeOpen) missingConfiguration.push("The owner must approve the storefront and open ordering.");
   if (settings.deliveryFeeFils === null) missingConfiguration.push("Set the delivery charge and confirm delivery areas.");
   if (!settings.codEnabled) missingConfiguration.push("Enable Cash on Delivery after confirming order fulfilment.");
-  const contactEnabled = !!(process.env.RESEND_API_KEY && settings.contactTo && settings.contactFrom);
+  const contactEnabled = isContactEnabled();
   if (!contactEnabled) missingConfiguration.push("Connect Resend, a verified sender and the store's contact recipient.");
   if (!settings.instagramUrl) missingConfiguration.push("Add the official Instagram account URL.");
   if (catalog.some(p => p.category === "blankets" && p.priceFils === null))
@@ -36,7 +40,7 @@ export function storeConfig() {
   };
 }
 
-export function quoteCart(inputLines: LunotteCartLine[]) {
+export function quoteCart(inputLines: LunotteCartLine[], catalog: Catalog) {
   const normalized = new Map<string, LunotteCartLine>();
   for (const line of inputLines) {
     if (!Number.isInteger(line.quantity) || line.quantity < 1 || line.quantity > 20) throw new StoreValidationError("Choose a quantity between 1 and 20.");
@@ -55,7 +59,7 @@ export function quoteCart(inputLines: LunotteCartLine[]) {
     if (product.concept) reasons.push(`${product.name} is a design concept; physical availability requires owner approval.`);
     return { ...line, name: product.name, unitPriceFils: product.priceFils, lineTotalFils: product.priceFils * line.quantity };
   });
-  const config = storeConfig();
+  const config = storeConfig(catalog);
   if (config.pricesAreDraft) reasons.push("Draft prices need the store owner's approval.");
   if (!settings.storeOpen) reasons.push("Ordering has not opened.");
   if (config.deliveryFeeFils === null) reasons.push("The delivery fee has not been configured.");

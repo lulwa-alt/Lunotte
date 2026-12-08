@@ -50,3 +50,11 @@ Bag prices use editable individual KWD draft values within the stated KD 20–30
 **Why:** The user explicitly requested draft prices be identified and not treated as final, no blanket prices be invented, and payment success never be simulated.
 
 **How to apply:** Keep sales disabled while any required approval or charge is missing; report exact configuration gaps in the preview and before launch.
+
+## Browser form validation
+
+Validate formatted phone inputs in the current browser runtime; HTML `pattern` expressions use Unicode-set syntax, which requires escaping reserved punctuation inside character classes.
+
+**Why:** The checkout phone pattern was silently ignored by current Chrome until its punctuation was escaped.
+
+**How to apply:** Test both malformed and valid examples in the browser, and keep the client pattern aligned with the server-side Zod rule.

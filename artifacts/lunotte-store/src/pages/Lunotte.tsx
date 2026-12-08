@@ -707,7 +707,7 @@ export default function Lunotte() {
       {cart.length === 0 ? <div className="empty-state"><h2 className="serif">Your bag is empty.</h2><p>Add a piece before continuing to checkout.</p><button className="button-primary" type="button" onClick={() => go("shop-all")}>Browse the collection</button></div> : <div className="checkout-layout">
         <form className="checkout-form" onSubmit={placeOrder}>
           <label className="field-label">Full name<input autoComplete="name" value={formValues.name} onChange={(event) => setFormValue("name", event.target.value)} minLength={2} maxLength={100} required /></label>
-          <label className="field-label">Phone number<input autoComplete="tel" type="tel" value={formValues.phone} onChange={(event) => setFormValue("phone", event.target.value)} pattern="^\+?[0-9 ()-]{8,20}$" required /></label>
+          <label className="field-label">Phone number<input autoComplete="tel" type="tel" value={formValues.phone} onChange={(event) => setFormValue("phone", event.target.value)} pattern={"^\\+?[0-9 \\(\\)\\-]{8,20}$"} required /></label>
           <label className="field-label">Delivery address<input autoComplete="street-address" value={formValues.address} onChange={(event) => setFormValue("address", event.target.value)} minLength={12} maxLength={1000} required /></label>
           <label className="field-label">Country<select value="KW" disabled aria-label="Country"><option value="KW">Kuwait</option></select></label>
           <fieldset style={{ border: 0, padding: 0, margin: "4px 0" }}><legend className="label">Available payment methods</legend>

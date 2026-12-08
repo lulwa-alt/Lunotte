@@ -1,1 +1,2 @@
 - [LUNOTTE product and launch rules](lunotte-product.md) — four bag designs, honest colour previews and pricing, design approval before publication.
+- [LUNOTTE Supabase auth](lunotte-auth.md) — email registration requires confirmation before treating a new account as signed in.

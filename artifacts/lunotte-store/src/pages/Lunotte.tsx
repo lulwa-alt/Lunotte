@@ -11,6 +11,8 @@ import type {
   LunotteOrderReceipt, LunotteProduct, LunotteQuote,
 } from "@workspace/api-client-react";
 import { useBoutiqueHistory } from "@/hooks/useBoutiqueHistory";
+import { useSupabaseAuth } from "@/hooks/useSupabaseAuth";
+import AuthPage from "@/pages/AuthPage";
 
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 type QuoteState = { signature: string; quote: LunotteQuote };
@@ -37,7 +39,7 @@ const errorText = (error: unknown, fallback: string) => {
 const validViews = new Set([
   "home", "shop-all", "crochet-bags", "crochet-blankets", "new-arrivals",
   "about", "discover", "contact", "cart", "checkout", "wishlist", "faq",
-  "shipping-returns", "care", "confirmation",
+  "shipping-returns", "care", "confirmation", "login", "signup", "account",
 ]);
 const readStoredArray = (key: string): unknown[] => {
   try {
@@ -58,6 +60,7 @@ export default function Lunotte() {
   const quoteMutation = useQuoteLunotteCart();
   const messageMutation = useSendLunotteMessage();
   const orderMutation = usePlaceLunotteOrder();
+  const auth = useSupabaseAuth();
   const products = catalogQuery.data ?? [];
   const config = configQuery.data;
   const [activeProductId, setActiveProductId] = useState("");
@@ -212,6 +215,9 @@ export default function Lunotte() {
       "shipping-returns": { title: "Shipping & returns | LUNOTTE", description: "Shipping and returns information from LUNOTTE." },
       care: { title: "Care | LUNOTTE", description: "Care information for LUNOTTE crochet pieces." },
       confirmation: { title: "Order confirmation | LUNOTTE", description: "Your LUNOTTE order confirmation." },
+      login: { title: "Log in | LUNOTTE", description: "Log in to your LUNOTTE account." },
+      signup: { title: "Create an account | LUNOTTE", description: "Create a LUNOTTE account with your email address." },
+      account: { title: "Your account | LUNOTTE", description: "Manage your LUNOTTE account session." },
     };
     return titles[view] ?? { title: "LUNOTTE", description: "A considered crochet boutique." };
   }, [activeProduct, productView, view]);
@@ -420,6 +426,9 @@ export default function Lunotte() {
       <button className="nav-link" type="button" onClick={() => go("about")}>About</button>
       <button className="nav-link" type="button" onClick={() => go("discover")}>Discover</button>
       <button className="nav-link" type="button" onClick={() => go("contact")}>Contact</button>
+      <button className="nav-link" type="button" onClick={() => go(auth.user ? "account" : "login")} data-testid="nav-account">
+        {auth.user ? "Account" : "Log in"}
+      </button>
     </nav>
     <div className="header-actions">
       <button className="icon-action" type="button" onClick={() => go("cart")} aria-label={`Shopping bag, ${cartCount} items`} data-testid="open-shopping-bag">
@@ -433,7 +442,8 @@ export default function Lunotte() {
         {[["Shop All", "shop-all"], ["Crochet Bags", "crochet-bags"], ["Crochet Blankets", "crochet-blankets"], ["New Arrivals", "new-arrivals"]].map(([label, target]) =>
           <a href={`?page=${target}`} key={target} onClick={(event) => { event.preventDefault(); go(target); }}>{label}</a>)}
       </div>}
-      {[["About", "about"], ["Discover", "discover"], ["Contact", "contact"], ["Wishlist", "wishlist"]].map(([label, target]) =>
+      {[["About", "about"], ["Discover", "discover"], ["Contact", "contact"], ["Wishlist", "wishlist"],
+        [auth.user ? "Account" : "Log in", auth.user ? "account" : "login"]].map(([label, target]) =>
         <a href={`?page=${target}`} key={target} onClick={(event) => { event.preventDefault(); go(target); }}>{label}</a>)}
     </nav>}
   </header>;
@@ -657,6 +667,16 @@ export default function Lunotte() {
         </aside>
       </div>
     </main>}
+
+    {(view === "login" || view === "signup" || view === "account") && <AuthPage
+      mode={view}
+      user={auth.user}
+      isLoading={auth.isLoading}
+      signUp={auth.signUp}
+      signIn={auth.signIn}
+      signOut={auth.signOut}
+      navigate={go}
+    />}
 
     {view === "cart" && <main className="page cart-page">
       <span className="eyebrow">Your selection</span><h1 className="serif">Shopping bag</h1>

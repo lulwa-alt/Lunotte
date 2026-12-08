@@ -1,11 +1,11 @@
 import { createClient } from '@supabase/supabase-js';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL?.trim();
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+const supabaseClientKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
 
 const missingVariables = [
   !supabaseUrl && 'VITE_SUPABASE_URL',
-  !supabaseAnonKey && 'VITE_SUPABASE_ANON_KEY',
+  !supabaseClientKey && 'VITE_SUPABASE_ANON_KEY',
 ].filter((key): key is string => Boolean(key));
 
 if (missingVariables.length > 0) {
@@ -14,23 +14,21 @@ if (missingVariables.length > 0) {
   );
 }
 
-export const supabase = createClient(supabaseUrl!, supabaseAnonKey!);
+export const supabase = createClient(supabaseUrl!, supabaseClientKey!);
 
 /**
- * Read-only connectivity check against PostgREST's root endpoint.
- * This verifies the project URL and anon key without reading table data
+ * Read-only connectivity check against Supabase Auth's health endpoint.
+ * This verifies the project URL and publishable key without accessing tables
  * or creating database objects.
  */
 export async function verifySupabaseConnection(): Promise<{
   connected: true;
   status: number;
 }> {
-  const response = await fetch(`${supabaseUrl!.replace(/\/+$/, '')}/rest/v1/`, {
+  const response = await fetch(`${supabaseUrl!.replace(/\/+$/, '')}/auth/v1/health`, {
     method: 'GET',
     headers: {
-      apikey: supabaseAnonKey!,
-      Authorization: `Bearer ${supabaseAnonKey!}`,
-      Accept: 'application/openapi+json',
+      apikey: supabaseClientKey!,
     },
   });
 

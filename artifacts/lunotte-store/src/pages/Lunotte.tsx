@@ -21,6 +21,7 @@ type FormValues = { name: string; phone: string; address: string; email: string;
 const cartStorageKey = "lunotte-demo-cart";
 const wishlistStorageKey = "lunotte-wishlist";
 const receiptStorageKey = "lunotte-recent-order";
+const stripeTestPaymentUrl = "https://buy.stripe.com/test_14A7sNcvn9sM0XDedh5ZC00";
 const asset = (src?: string) => {
   if (!src) return "";
   if (/^(https?:)?\/\//.test(src) || src.startsWith("data:")) return src;
@@ -754,6 +755,10 @@ export default function Lunotte() {
           <button className="button-primary" type="submit" disabled={!checkoutAvailable || orderMutation.isPending}>
             {orderMutation.isPending ? "Placing order…" : config?.paymentMethods.some((method) => method.id === "cod") ? "Place cash-on-delivery order" : "Ordering is not enabled"}
           </button>
+          <a className="button-outline" href={stripeTestPaymentUrl} target="_blank" rel="noopener noreferrer">
+            Open Stripe test checkout
+          </a>
+          <p className="quote-wait">Test mode only; this link is not connected to your bag total or an order record.</p>
           <p className="quote-wait">{config?.paymentMethods.some((method) => method.id === "cod")
             ? "No card information is collected here. Confirmed cash-on-delivery orders remain awaiting payment."
             : "No payment method is active; this button will remain unavailable until the store owner enables one."}</p>

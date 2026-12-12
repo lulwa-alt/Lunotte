@@ -1,3 +1,9 @@
 {
-  "outputDirectory": "artifacts/lunotte-store/dist/public"
+  "outputDirectory": "artifacts/lunotte-store/dist/public",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://lunotte-crochet-boutique.replit.app/api/:path*"
+    }
+  ]
 }

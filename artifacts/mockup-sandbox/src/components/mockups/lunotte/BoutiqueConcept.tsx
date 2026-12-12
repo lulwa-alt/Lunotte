@@ -6,7 +6,11 @@ type Colour = { name: string; hex: string; image?: string };
 type Product = { id: string; name: string; descriptor: string; description: string; colours: Colour[]; photos: string[] };
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 
-const img = (name: string) => `/__mockup/images/lunotte/${name}`;
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const img = (name: string) => `${baseUrl}images/lunotte/${name}`;
+const publicAsset = (name: string) => `${baseUrl}${name}`;
 const products: Product[] = [
   { id: "structured", name: "Structured Handle Bag", descriptor: "A considered silhouette", description: "A sculptural crochet bag with a defined body and distinctive rounded handles. Each piece brings a tactile finish to everyday dressing.", colours: [
     { name: "Chocolate", hex: "#50352f", image: img("structured-chocolate.png") }, { name: "Burgundy", hex: "#642d3d", image: img("structured-burgundy.png") }, { name: "Cream", hex: "#efe5d5", image: img("structured-cream.png") }, { name: "Navy", hex: "#20283a", image: img("structured-navy.png") }, { name: "Black", hex: "#252321" }, { name: "Dusty Rose", hex: "#b98482" },
@@ -90,7 +94,7 @@ export function BoutiqueConcept() {
       </section>
 
       <section className="concept-editorial" aria-label="Lifestyle concept imagery">
-        <div className="concept-image-wrap"><img src="/__mockup/images/lunotte-boutique-variant-lifestyle.png" alt="Lifestyle concept: a styled fashion scene with crochet bag, not a photograph of a specific product" />
+        <div className="concept-image-wrap"><img src={publicAsset("images/lunotte-boutique-variant-lifestyle.png")} alt="Lifestyle concept: a styled fashion scene with crochet bag, not a photograph of a specific product" />
           <span className="concept-stamp">LIFESTYLE CONCEPT<br /><small>Styled inspiration · not product photography</small></span>
         </div>
         <div className="concept-copy"><span className="eyebrow">A study in everyday rituals</span><h2 className="serif">Carry a little<br />of your own story.</h2>

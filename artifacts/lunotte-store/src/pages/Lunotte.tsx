@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { FormEvent, KeyboardEvent, TouchEvent } from "react";
 import {
   ArrowLeft, ArrowRight, ShoppingBag as Bag, Heart, Menu, Minus, Plus, X,
@@ -12,7 +12,8 @@ import type {
 } from "@workspace/api-client-react";
 import { useBoutiqueHistory } from "@/hooks/useBoutiqueHistory";
 import { useSupabaseAuth } from "@/hooks/useSupabaseAuth";
-import AuthPage from "@/pages/AuthPage";
+
+const AuthPage = lazy(() => import("@/pages/AuthPage"));
 
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 type QuoteState = { signature: string; quote: LunotteQuote };
@@ -668,15 +669,26 @@ export default function Lunotte() {
       </div>
     </main>}
 
-    {(view === "login" || view === "signup" || view === "account") && <AuthPage
-      mode={view}
-      user={auth.user}
-      isLoading={auth.isLoading}
-      signUp={auth.signUp}
-      signIn={auth.signIn}
-      signOut={auth.signOut}
-      navigate={go}
-    />}
+    {(view === "login" || view === "signup" || view === "account") && (
+      <Suspense
+        fallback={
+          <main className="page editorial-page">
+            <p className="quote-wait" role="status">Loading your account…</p>
+          </main>
+        }
+      >
+        <AuthPage
+          mode={view}
+          user={auth.user}
+          isLoading={auth.isLoading}
+          authError={auth.error}
+          signUp={auth.signUp}
+          signIn={auth.signIn}
+          signOut={auth.signOut}
+          navigate={go}
+        />
+      </Suspense>
+    )}
 
     {view === "cart" && <main className="page cart-page">
       <span className="eyebrow">Your selection</span><h1 className="serif">Shopping bag</h1>

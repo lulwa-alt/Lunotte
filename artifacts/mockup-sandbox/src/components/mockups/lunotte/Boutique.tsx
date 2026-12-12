@@ -15,7 +15,10 @@ type Product = {
 };
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 
-const img = (name: string) => `/__mockup/images/lunotte/${name}`;
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const img = (name: string) => `${baseUrl}images/lunotte/${name}`;
 const generated = (name: string): GalleryImage => ({
   src: img(`generated/${name}.jpg`),
   generated: true,
@@ -288,7 +291,7 @@ export function Boutique() {
     {view !== "home" && <div className="announcement">Small-batch crochet · Made by hand, chosen by you</div>}
     <header className="header">
       <button className="mobile-toggle" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "×" : "☰"}</button>
-      <button className="wordmark" aria-label="LUNOTTE home" onClick={() => go("home")}><img src="/__mockup/images/lunotte/lunotte-script-wordmark.svg" alt="LUNOTTE" /></button>
+      <button className="wordmark" aria-label="LUNOTTE home" onClick={() => go("home")}><img src={img("lunotte-script-wordmark.svg")} alt="LUNOTTE" /></button>
       {nav}
       <div className="header-tools">
         <button className="header-action" onClick={() => go("shop-all")}>Discover</button>

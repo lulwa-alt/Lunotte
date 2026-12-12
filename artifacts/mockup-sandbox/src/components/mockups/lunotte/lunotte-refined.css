@@ -305,8 +305,8 @@
   width: 154px;
   height: 57px;
   background: currentColor;
-  -webkit-mask: url("/__mockup/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
-  mask: url("/__mockup/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
+  -webkit-mask: url("/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
+  mask: url("/images/lunotte/lunotte-script-wordmark.svg") center / contain no-repeat;
 }
 
 .lunotte-refined .footer-brand {

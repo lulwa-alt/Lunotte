@@ -5,7 +5,10 @@ type Colour = { name: string; hex: string; image?: string };
 type Product = { id: string; name: string; descriptor: string; description: string; colours: Colour[]; photos: string[] };
 type CartLine = { key: string; productId: string; colour: string; quantity: number };
 
-const image = (name: string) => `/__mockup/images/lunotte/${name}`;
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const image = (name: string) => `${baseUrl}images/lunotte/${name}`;
 const products: Product[] = [
   {
     id: "structured", name: "Colette", descriptor: "Structured handle clutch",

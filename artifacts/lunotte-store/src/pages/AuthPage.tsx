@@ -21,6 +21,7 @@ type AuthPageProps = {
   mode: AuthMode;
   user: User | null;
   isLoading: boolean;
+  authError: string;
   signUp: (email: string, password: string) => Promise<{ hasSession: boolean }>;
   signIn: (email: string, password: string) => Promise<User>;
   signOut: () => Promise<void>;
@@ -35,6 +36,7 @@ export default function AuthPage({
   mode,
   user,
   isLoading,
+  authError,
   signUp,
   signIn,
   signOut,
@@ -126,6 +128,7 @@ export default function AuthPage({
       <span className="eyebrow">Your LUNOTTE account</span>
       <h1 className="serif">{title}</h1>
       <p>{isSignup ? "Create an account with your email address and a password." : "Log in to your LUNOTTE account."}</p>
+      {authError && <p className="form-feedback" role="alert">{authError}</p>}
 
       <div className="auth-panel">
         <Form {...form}>
